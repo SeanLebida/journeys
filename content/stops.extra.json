@@ -212,9 +212,76 @@
   }
  },
  {
-  "id": "journey-exodus-1",
+  "id": "journey-exodus-6",
   "journeyId": "journey-exodus",
   "order": 1,
+  "siteId": "site-red-sea-crossing",
+  "legMode": "sea",
+  "dateRange": {
+   "startYear": -1446,
+   "endYear": -1250,
+   "display": {
+    "en": "c. 1446 BC (early date) or c. 1260 BC (late date) — debated"
+   },
+   "approximate": true
+  },
+  "eventSummary": {
+   "en": "God opened the sea and Israel walked through, and the water returned over Egypt's chariots (Exodus 14). This stop pauses on a working line across the northern Gulf of Suez, open Red Sea, about 11 km across and about 27 m deep, slope under 1 percent. That pause does not decide the crossing. The rival seas are listed below, each with a seafloor grade. Reports of chariot parts and human remains are under Archaeological finds, marked unconfirmed."
+  },
+  "scriptureRefs": [
+   "Exodus 14:21-28",
+   "Exodus 15:4"
+  ],
+  "confidence": "disputed",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-scripture-exodus-14-21-28",
+   "cit-scripture-exodus-15-4",
+   "cit-etopo-2022",
+   "cit-byers-exodus-crossing-2006",
+   "cit-ot-exodus"
+  ],
+  "disputes": {
+   "en": "This working pin is the northern Gulf of Suez line used for the animated trace only. Ballah, the Bitter Lakes, Nuweiba, the Strait of Tiran, and the head of Aqaba stay rival pins on the site below, each with its own seafloor grade."
+  }
+ },
+ {
+  "id": "journey-exodus-1",
+  "journeyId": "journey-exodus",
+  "order": 2,
+  "siteId": "site-rephidim-wadi-feiran",
+  "legMode": "land",
+  "dateRange": {
+   "startYear": -1446,
+   "endYear": -1250,
+   "display": {
+    "en": "c. 1446 BC (early date) or c. 1260 BC (late date) — debated"
+   },
+   "approximate": true
+  },
+  "eventSummary": {
+   "en": "At Rephidim Moses struck the rock and water came out (Exodus 17:1-7), and Amalek fought Israel there. Traditional maps put Rephidim in Wadi Feiran. The place is disputed. The boulder is not located. Numbers 20 is the later strike at Kadesh, already on that site."
+  },
+  "scriptureRefs": [
+   "Exodus 17:1-7",
+   "Exodus 17:8-16"
+  ],
+  "confidence": "disputed",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-scripture-exodus-17-1-7",
+   "cit-scripture-exodus-17-8-16",
+   "cit-osm-wadi-feiran-540272916",
+   "cit-ot-exodus"
+  ],
+  "disputes": {
+   "en": "Rephidim is not securely located; the pin marks the traditional Wadi Feiran region, not a located boulder. Exodus 17 and Numbers 20 are separate events."
+  }
+ },
+ {
+  "id": "journey-exodus-2",
+  "journeyId": "journey-exodus",
+  "order": 3,
   "siteId": "site-mount-sinai",
   "legMode": "land",
   "dateRange": {
@@ -246,9 +313,9 @@
   }
  },
  {
-  "id": "journey-exodus-2",
+  "id": "journey-exodus-3",
   "journeyId": "journey-exodus",
-  "order": 2,
+  "order": 4,
   "siteId": "site-kadesh-barnea",
   "legMode": "land",
   "dateRange": {
@@ -280,9 +347,9 @@
   }
  },
  {
-  "id": "journey-exodus-3",
+  "id": "journey-exodus-4",
   "journeyId": "journey-exodus",
-  "order": 3,
+  "order": 5,
   "siteId": "site-mount-nebo",
   "legMode": "land",
   "dateRange": {
@@ -314,9 +381,9 @@
   }
  },
  {
-  "id": "journey-exodus-4",
+  "id": "journey-exodus-5",
   "journeyId": "journey-exodus",
-  "order": 4,
+  "order": 6,
   "siteId": "site-final-journey-jericho",
   "legMode": "land",
   "dateRange": {

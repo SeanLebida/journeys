@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { TraceJourneyLink } from '../map-trace/TraceJourneyLink';
 import { useTranslation } from 'react-i18next';
@@ -17,6 +17,8 @@ import {
   ensureAtlasLayers,
   removeAtlasLayers,
   setAtlasFilter,
+  setAtlasLabelTone,
+  setAtlasLabelZoom,
   setLayerVisible,
   setSelectedBattleArea,
   siteIdFromFeature,
@@ -26,6 +28,11 @@ import { PlaceFrame } from '../../components/PlaceFrame';
 import { SiteViews } from '../../components/SiteViews';
 import { SiteCandidates } from '../../components/SiteCandidates';
 import { BattleCard, SiteExtras } from '../../components/SiteExtras';
+import { WhoseMapChooser } from '../../components/WhoseMapChooser';
+import { routesForSite } from '../../map/exodusCompare';
+import { useExodusCompareMap } from '../../map/useExodusCompareMap';
+import { useResolvedDark } from '../../state/theme';
+import { useMapLayersStore } from '../../state/useMapLayersStore';
 
 const CONFIDENCES = ['high', 'medium', 'legendary', 'disputed'];
 // Span the whole biblical timeline: Creation (4004 BC) through the
@@ -61,8 +68,28 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
   const [maxYear, setMaxYear] = useState(YEAR_MAX);
   const [selected, setSelected] = useState<string | null>(null);
   const [selectedBattle, setSelectedBattle] = useState<string | null>(null);
+  const dark = useResolvedDark();
+  const darkRef = useRef(dark);
+  darkRef.current = dark;
+  const labelsAlwaysOn = useMapLayersStore((st) => st.labelsAlwaysOn);
   // When the reader clicked a rival pin, fly there instead of the working pin.
   const [focus, setFocus] = useState<{ lon: number; lat: number } | null>(null);
+  // "Whose map?": no route is picked by default, so every candidate draws equally.
+  const [compareRoute, setCompareRoute] = useState<string | null>(null);
+  const compareOpen = selected !== null && bundle.site(selected)?.candidates?.some((c) => c.id && c.pinPrecision) === true;
+  const activeRoute = compareOpen ? compareRoute : null;
+  const compare = useExodusCompareMap({
+    bundle,
+    enabled: true,
+    visible: showSites,
+    activeRoute,
+    showLines: compareOpen,
+    onPickCandidate: (siteId, lon, lat) => {
+      setFocus({ lon, lat });
+      setSelected(siteId);
+      setSelectedBattle(null);
+    },
+  });
 
   // `/atlas?site=…` is how the timeline and the Bible reader hand a place over
   // to the map. Unknown ids are ignored rather than blanking the panel.
@@ -78,9 +105,23 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
-    const add = () => ensureAtlasLayers(map, bundle);
+    const add = () => {
+      ensureAtlasLayers(map, bundle, { dark: darkRef.current });
+      setAtlasLabelZoom(map, useMapLayersStore.getState().labelsAlwaysOn);
+    };
+    // A one-shot 'load' wait misses when the map already loaded and another
+    // layer's setData has made isStyleLoaded() false; retry on idle instead.
+    const onIdle = () => {
+      if (map.getLayer(ATLAS_LAYERS.sites)) return void map.off('idle', onIdle);
+      try {
+        add();
+        map.off('idle', onIdle);
+      } catch {
+        /* style not ready yet; next idle */
+      }
+    };
     if (map.isStyleLoaded()) add();
-    else map.once('load', add);
+    else map.on('idle', onIdle);
 
     const onClick = (e: MapLayerMouseEvent) => {
       const feat = e.features?.[0];
@@ -99,28 +140,37 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
     };
     const onEnter = () => (map.getCanvas().style.cursor = 'pointer');
     const onLeave = () => (map.getCanvas().style.cursor = '');
-    map.on('click', ATLAS_LAYERS.sites, onClick);
-    map.on('click', ATLAS_LAYERS.candidates, onClick);
-    map.on('mouseenter', ATLAS_LAYERS.sites, onEnter);
-    map.on('mouseenter', ATLAS_LAYERS.candidates, onEnter);
-    map.on('mouseleave', ATLAS_LAYERS.sites, onLeave);
-    map.on('mouseleave', ATLAS_LAYERS.candidates, onLeave);
+    // The dot, its 44px hit disc and its name all open the place.
+    const tappable = [ATLAS_LAYERS.siteHit, ATLAS_LAYERS.siteLabels, ATLAS_LAYERS.candidates];
+    for (const id of tappable) {
+      map.on('click', id, onClick);
+      map.on('mouseenter', id, onEnter);
+      map.on('mouseleave', id, onLeave);
+    }
     return () => {
-      map.off('click', ATLAS_LAYERS.sites, onClick);
-      map.off('click', ATLAS_LAYERS.candidates, onClick);
-      map.off('mouseenter', ATLAS_LAYERS.sites, onEnter);
-      map.off('mouseenter', ATLAS_LAYERS.candidates, onEnter);
-      map.off('mouseleave', ATLAS_LAYERS.sites, onLeave);
-      map.off('mouseleave', ATLAS_LAYERS.candidates, onLeave);
+      map.off('idle', onIdle);
+      for (const id of tappable) {
+        map.off('click', id, onClick);
+        map.off('mouseenter', id, onEnter);
+        map.off('mouseleave', id, onLeave);
+      }
       removeAtlasLayers(map);
     };
   }, [mapRef, ready, bundle]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    setAtlasLabelTone(map, dark);
+    setAtlasLabelZoom(map, labelsAlwaysOn);
+  }, [mapRef, ready, dark, labelsAlwaysOn]);
 
   // Reflect UI state onto the map.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !map.getLayer(ATLAS_LAYERS.sites)) return;
-    setLayerVisible(map, ATLAS_LAYERS.sites, showSites);
+    for (const id of [ATLAS_LAYERS.sites, ATLAS_LAYERS.siteLabels, ATLAS_LAYERS.siteBlockers, ATLAS_LAYERS.siteHit])
+      setLayerVisible(map, id, showSites);
     setLayerVisible(map, ATLAS_LAYERS.candidates, showSites);
     for (const id of ROUTE_LAYER_IDS) setLayerVisible(map, id, showRoutes);
     for (const id of [ATLAS_LAYERS.battles, ATLAS_LAYERS.battleAreas, ATLAS_LAYERS.battleAreasLine, ATLAS_LAYERS.battleAreaSelected])
@@ -158,8 +208,10 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
     return () => markers.forEach((m) => m.remove());
   }, [mapRef, ready, bundle, showBattles, conf, maxYear]);
 
-  // Name label next to every visible dot — no glyph/font source is shipped,
-  // so labels are DOM markers (mirrors the circle layer's own filter).
+  // Visible names are the `atlas-sites-labels` symbol layer, so MapLibre's
+  // collision keeps them off each other and off the "Whose map?" names. These
+  // DOM buttons stay only for keyboard and screen-reader users: invisible and
+  // click-through until focused (mirrors the circle layer's own filter).
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready || !showSites) return;
@@ -168,7 +220,7 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
       .map((s) => {
         const el = document.createElement('button');
         el.type = 'button';
-        el.className = 'site-label';
+        el.className = 'site-label site-label--kbd';
         el.textContent = s.name;
         el.setAttribute('aria-label', `Show details for ${s.name}`);
         el.addEventListener('click', () => {
@@ -185,7 +237,7 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
   // extra labels for identifications the reader has not asked about.
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !ready || !showSites || !selected) return;
+    if (!map || !ready || !showSites || !selected || compare.siteIds.has(selected)) return;
     const markers = atlasCandidateLabels(bundle, selected)
       .filter((c) => c.ymax >= YEAR_MIN && c.ymin <= maxYear && conf.includes(c.parentConfidence))
       .map((c) => {
@@ -202,7 +254,7 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
         return labelledMarker(el, { element: el, anchor: 'left', offset: [10, 0] }, [c.lon, c.lat], map);
       });
     return () => markers.forEach((m) => m.remove());
-  }, [mapRef, ready, bundle, showSites, conf, maxYear, selected]);
+  }, [mapRef, ready, bundle, showSites, conf, maxYear, selected, compare]);
 
   // A collapsed sheet would hide the details just opened; lift it to half so
   // the place reads at once and the map stays in view above it.
@@ -219,6 +271,21 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
     const siteId = selected ?? (selectedBattle ? bundle.battle(selectedBattle)?.siteId : undefined);
     if (!siteId) return;
     const site = bundle.site(siteId);
+    // A compared site has no single working pin: frame all of its candidates
+    // so opening the sheet does not quietly centre one of them.
+    const rivals = compare.cands.filter((c) => c.siteId === siteId);
+    if (site && !focus && rivals.length > 1) {
+      const lons = rivals.map((c) => c.lon);
+      const lats = rivals.map((c) => c.lat);
+      map.fitBounds(
+        [
+          [Math.min(...lons), Math.min(...lats)],
+          [Math.max(...lons), Math.max(...lats)],
+        ],
+        { padding: 32, maxZoom: 7, duration: 800 },
+      );
+      return;
+    }
     if (site) {
       const lon = focus?.lon ?? site.coordinates.value.lon;
       const lat = focus?.lat ?? site.coordinates.value.lat;
@@ -228,7 +295,7 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
         duration: 800,
       });
     }
-  }, [mapRef, ready, selected, selectedBattle, bundle, focus]);
+  }, [mapRef, ready, selected, selectedBattle, bundle, focus, compare]);
 
   const site = selected ? bundle.site(selected) : undefined;
   const stopsHere = selected ? bundle.stopsForSite(selected) : [];
@@ -240,6 +307,7 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
       ? `Details: ${battle.title.en}`
       : undefined;
   const closeDetails = () => {
+    setCompareRoute(null);
     setSelected(null);
     setSelectedBattle(null);
     setFocus(null);
@@ -327,6 +395,14 @@ function Atlas({ bundle }: { bundle: BundleIndex }) {
             <DisputeNote text={site.coordinates.disputes?.en} />
             <Citations ids={[...new Set([...site.citations, ...site.coordinates.citations])]} bundle={bundle} />
           </ReferenceStack>
+          {compare.siteIds.has(site.id) && (
+            <WhoseMapChooser
+              routes={routesForSite(compare.routes, site.id)}
+              selectedId={compareRoute}
+              onSelect={setCompareRoute}
+              bundle={bundle}
+            />
+          )}
           <SiteCandidates
             site={site}
             bundle={bundle}
