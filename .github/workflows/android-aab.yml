@@ -27,9 +27,10 @@ on:
       track:
         description: 'Google Play track to publish to'
         required: true
-        default: 'internal'
+        default: 'internal,alpha'
         type: choice
         options:
+          - 'internal,alpha'
           - internal
           - alpha
           - beta
