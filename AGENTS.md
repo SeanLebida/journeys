@@ -8,6 +8,22 @@ Parent holds judgment and dispatch per `~/.grok/rules/director.md`. Class 0 stay
 
 Before `/compact` or `/new` on an in-progress task, write a short handoff and restart from it — no prior-transcript paste. Token hygiene: `~/.grok/rules/context-budget.md` and `/cached-tokens`.
 
+### Models
+
+**Parent / orchestrator:** always the smartest available **Grok / xAI** model in the picker (`grok-4*`, `cursor-grok-*`; high/xhigh when supported). Classify, checklist, merge — not noisy work. On Grok catalog rollout, prefer/update to the newest top-tier Grok orchestration model. User override still wins (including if they explicitly name a third-party model and have credits).
+
+**Workers:** most efficient **plan-included** models (Composer / Grok allowlist). Scan → fastest/cheapest capable; employee, lead, debugger, reviewer → best cost/quality plan-included. Always pass the current worker slug on spawn; never inherit an expensive parent. Unnamed children under Auto still follow the allowlist in `~/.grok/rules/subagent-models.md`.
+
+**Current targets (2026-12-08 — refresh on Grok/Composer rollout):**
+
+| Role | Model |
+|------|--------|
+| Parent | Smartest available Grok (example: `grok-4.7` high/xhigh — update when a smarter Grok ships) |
+| scan | `composer-2.5-fast` |
+| employee, lead, debugger, reviewer | `composer-2.5` |
+
+On rollout, update this section, `~/.grok/rules/subagent-models.md`, `~/.cursor/rules/subagent-models.mdc`, and `~/.grok/agents/*.md` frontmatter together.
+
 ## Store notes (Play / TestFlight)
 
 Play and TestFlight release notes are written for end users and must stay under 500 characters.
