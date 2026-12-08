@@ -82,3 +82,5 @@ Copy this skeleton to start a new entry:
 - [2026-11-14-youversion-offline-typecheck](2026-11-14-youversion-offline-typecheck.md) — Re-read navigator.onLine so a second offline check still typechecks.
 - [2026-11-14-trace-skip-camera](2026-11-14-trace-skip-camera.md) — Skip cancels the leg jumpTo; sheet setPadding aborts the arrival easeTo.
 - [2026-11-13 YouVersion cache](2026-11-13-youversion-cache.md)
+- [2026-12-08-1645-exodus-crossing-stop](2026-12-08-1645-exodus-crossing-stop.md) — Yam Suph crossing is journey stop `journey-exodus-6`; gulf working pin at 29.92 N, 32.55 E; route split and artifact claim labels.
+- [2026-12-08-exodus-red-sea-grades](2026-12-08-exodus-red-sea-grades.md) — Exodus working trace crosses the northern Gulf of Suez; ETOPO 2022 grades on crossing cards; disputed Nuweiba artifacts.

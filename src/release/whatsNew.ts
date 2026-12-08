@@ -18,6 +18,23 @@ export interface WhatsNewRelease {
  */
 export const RELEASES: WhatsNewRelease[] = [
   {
+    version: '0.3.31',
+    steps: [
+      {
+        title: 'Exodus stops at the sea',
+        body: 'The Exodus journey now ends at the Yam Suph crossing. The working route crosses the northern Gulf of Suez.',
+      },
+      {
+        title: 'Other crossings on the map',
+        body: 'Proposed crossings stay visible with width, depth, and slope on each site.',
+      },
+      {
+        title: 'Rephidim and chariot reports',
+        body: 'Rephidim, where Moses struck the rock, is its own stop. Reports of chariot parts and remains are marked unconfirmed.',
+      },
+    ],
+  },
+  {
     version: '0.3.30',
     steps: [
       {
