@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import type { BundleIndex } from '../content/useBundle';
 import type { TArtifact, TBattle, TBattleKind, TMiracle, TMiracleKind, TVideo, TWitness } from '../content/schema';
 import { Citations, ClaimMeta, DisputeNote, ReferenceStack, ScripturePassage } from '../content/citations';
@@ -14,6 +15,7 @@ const ARTIFACT_IMAGES = artifactImages as Record<string, ArtifactImageMeta>;
 
 /** An archaeological find: photo (if bundled), what it corroborates, sources. */
 export function ArtifactCard({ artifact, bundle }: { artifact: TArtifact; bundle: BundleIndex }) {
+  const { t } = useTranslation();
   const img = ARTIFACT_IMAGES[artifact.id];
   return (
     <article className="extra-card">
@@ -40,6 +42,11 @@ export function ArtifactCard({ artifact, bundle }: { artifact: TArtifact; bundle
       <header className="extra-card__head">
         <h5>{artifact.name.en}</h5>
         <ClaimMeta confidence={artifact.confidence} reviewStatus={artifact.reviewStatus} />
+        {artifact.claimStatus && (
+          <span className={`claim-status claim-status--${artifact.claimStatus}`}>
+            {t(`sourcing.claimStatus.${artifact.claimStatus}`)}
+          </span>
+        )}
       </header>
       {artifact.modernLocation && <p className="extra-card__meta">{artifact.modernLocation.en}</p>}
       <p className="claim-prose">{artifact.corroborates.en}</p>

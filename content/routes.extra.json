@@ -3095,48 +3095,74 @@
      30.79972
     ],
     [
-     31.89104,
-     30.73729
+     31.91,
+     30.74
     ],
     [
-     32.03035,
-     30.61243
+     32.02,
+     30.67
     ],
     [
-     32.1625,
-     30.4875
+     32.07,
+     30.58
     ],
     [
-     32.2875,
-     30.3625
+     32.2,
+     30.5
+    ],
+    [
+     32.25,
+     30.42
+    ],
+    [
+     32.28,
+     30.35
+    ],
+    [
+     32.3,
+     30.28
     ],
     [
      32.4,
-     30.23
+     30.15
     ],
     [
-     32.5,
-     30.09
+     32.44,
+     30.05
     ],
     [
-     32.575,
-     29.9775
+     32.47,
+     29.98
     ],
     [
-     32.625,
-     29.8925
+     32.48,
+     29.95
     ],
     [
-     32.6875,
-     29.75
+     32.52,
+     29.93
     ],
     [
-     32.7625,
-     29.55
+     32.55,
+     29.92
+    ]
+   ],
+   [
+    [
+     32.55,
+     29.92
     ],
     [
-     32.88,
-     29.3625
+     32.6,
+     29.91
+    ],
+    [
+     32.7,
+     29.85
+    ],
+    [
+     32.85,
+     29.65
     ],
     [
      33.04,
@@ -3155,8 +3181,14 @@
      28.8125
     ],
     [
-     33.5125,
-     28.7375
+     33.5224254,
+     28.7777571
+    ]
+   ],
+   [
+    [
+     33.5224254,
+     28.7777571
     ],
     [
      33.69382,
@@ -3347,11 +3379,20 @@
    ]
   ],
   "note": {
-   "en": "The traditional southern itinerary (Succoth, the Bitter Lakes crossing region, the west-Sinai coast to Jebel Musa), north to Kadesh, then the detour around Edom to the King's Highway and Mount Nebo. The route is disputed; this is the traditional reconstruction. Waypoints are drawn at map resolution along the documented route; the path is illustrative between attested points."
+   "en": "This working trace is not a chosen Yam Suph crossing. An earlier line climbed the Gebel Ataqa ridge near 32.14 E, 29.96 N and read like a mountain crossing; the water segment here is the open northern Gulf of Suez on low ground (ETOPO E-W at 29.875 N: about 27 m deep, slope under 1 percent). The gulf crossing is illustrative only. Land legs stay on dry ground west of the canal corridor, then through Wadi Feiran toward Jebel Musa. Other crossing proposals remain under Whose map. North from Sinai: Kadesh, the detour around Edom, the King's Highway, and Mount Nebo follow the traditional reconstruction. Waypoints are illustrative between attested stops."
   },
+  "legGrades": [
+   "reconstructed-land",
+   "reconstructed-land",
+   "reconstructed-land",
+   "reconstructed-land",
+   "reconstructed-land",
+   "reconstructed-land"
+  ],
   "citations": [
    "cit-route-kings-highway",
-   "cit-route-orbis"
+   "cit-route-orbis",
+   "cit-etopo-2022"
   ]
  },
  {
@@ -3384,6 +3425,244 @@
   },
   "citations": [
    "cit-route-orbis"
+  ]
+ },
+ {
+  "id": "route-pr-hoffmeier-ballah-safsafa",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.3,
+     30.7
+    ],
+    [
+     33.967222,
+     28.555556
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-hoffmeier-ballah-safsafa",
+  "note": {
+   "en": "James K. Hoffmeier's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-hoffmeier-ancient-israel-sinai",
+   "cit-hoffmeier-tynbul-2022"
+  ]
+ },
+ {
+  "id": "route-pr-hoffmeier-ballah-serbal",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.3,
+     30.7
+    ],
+    [
+     33.651667,
+     28.646389
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-hoffmeier-ballah-serbal",
+  "note": {
+   "en": "James K. Hoffmeier's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-hoffmeier-ancient-israel-sinai"
+  ]
+ },
+ {
+  "id": "route-pr-wood-ballah-tarif",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.3,
+     30.7
+    ],
+    [
+     34.633411,
+     29.669217
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-wood-ballah-tarif",
+  "note": {
+   "en": "Bryant G. Wood's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-wood-horeb-2008"
+  ]
+ },
+ {
+  "id": "route-pr-harel-bitter-sin-bishar",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.37461,
+     30.33275
+    ],
+    [
+     32.96119,
+     29.67164
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-harel-bitter-sin-bishar",
+  "note": {
+   "en": "Menashe Har-El's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-franz-sinai-arabia-2000"
+  ]
+ },
+ {
+  "id": "route-pr-kitchen-bitter-musa",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.37461,
+     30.33275
+    ],
+    [
+     33.975,
+     28.5394
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-kitchen-bitter-musa",
+  "note": {
+   "en": "Kenneth A. Kitchen's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-ref-kitchen",
+   "cit-byers-exodus-crossing-2006"
+  ]
+ },
+ {
+  "id": "route-pr-traditional-suez-musa",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     32.52627,
+     29.97371
+    ],
+    [
+     33.975,
+     28.5394
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-traditional-suez-musa",
+  "note": {
+   "en": "Traditional pilgrim reconstruction's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-byers-exodus-crossing-2006"
+  ]
+ },
+ {
+  "id": "route-pr-wyatt-nuweiba-lawz",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     34.6634,
+     29.04681
+    ],
+    [
+     35.3058,
+     28.6542
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-wyatt-nuweiba-lawz",
+  "note": {
+   "en": "Ron Wyatt and Lennart Moller's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-wyatt-chariot-wheels",
+   "cit-franz-not-lawz-2007"
+  ]
+ },
+ {
+  "id": "route-pr-cornuke-tiran-lawz",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     34.47072,
+     28.02358
+    ],
+    [
+     35.3058,
+     28.6542
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-cornuke-tiran-lawz",
+  "note": {
+   "en": "Jim Irwin, Bob Cornuke and Larry Williams's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-franz-not-lawz-2007"
+  ]
+ },
+ {
+  "id": "route-pr-humphreys-aqaba-badr",
+  "journeyId": "journey-exodus",
+  "legs": [
+   [
+    [
+     34.94821,
+     29.55805
+    ],
+    [
+     37.235,
+     27.25
+    ]
+   ]
+  ],
+  "legGrades": [
+   "schematic"
+  ],
+  "proposedRouteId": "pr-humphreys-aqaba-badr",
+  "note": {
+   "en": "Colin Humphreys's pairing. A straight connector between two pins, not the road the advocate describes and not survey-grade."
+  },
+  "citations": [
+   "cit-fritz-lost-sea-2016",
+   "cit-turpin-sinai-2022"
   ]
  }
 ]

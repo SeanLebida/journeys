@@ -409,6 +409,289 @@
   "pleiadesId": "905314398"
  },
  {
+  "id": "site-red-sea-crossing",
+  "ancientName": {
+   "en": "Yam Suph, the sea crossing"
+  },
+  "modernLocation": {
+   "en": "Proposed crossing points from Egypt's eastern frontier lakes to the Gulf of Aqaba (location disputed)"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 29.92,
+    "lon": 32.55
+   },
+   "confidence": "disputed",
+   "reviewStatus": "draft",
+   "citations": [
+    "cit-etopo-2022",
+    "cit-byers-exodus-crossing-2006",
+    "cit-ref-kitchen"
+   ],
+   "disputes": {
+    "en": "What was found. No one has found a signed monument that says \"this is the crossing.\" What we have are the place names in Exodus, the way the same Hebrew name is used later for the Gulf of Aqaba, Egyptian names for reedy lakes on Egypt's eastern border, and several carefully argued maps.\n\nWhat it might mean. If the name means a reedy lake on the border, the crossing may have been close to Egypt, in the Ballah or Bitter Lakes region, and Mount Sinai would then lie in the Sinai Peninsula. If the name here is the same sea Solomon later used at Elath, the crossing may have been in the Gulf of Aqaba, and Mount Sinai would then lie farther east, in Midian. Both of those readings come from people who are trying to follow the text, not to erase it.\n\nWhat's still uncertain. The exact body of water. The app shows the main proposals on the map and does not pretend to have settled them.\n\nHow did the water part? Exodus 14:21 says the Lord drove the sea back with a strong east wind all night. The Bible presents this as God's miracle. Some scientists have also built computer models of how a strong, steady wind can push back shallow water. One well-known study (Drews and Han, 2010) modeled an ancient lagoon near Tanis, in the northeastern Nile Delta. That is one way of picturing it, not the leading view here, and it does not prove where the crossing was. God is not limited to what a model can show.\n\nSources. Exodus 14-15; 1 Kings 9:26; Hoffmeier, Ancient Israel in Sinai (2005) and Tyndale Bulletin (2022); Kitchen, On the Reliability of the Old Testament (2003); Byers, Bible and Spade (2006); Fritz, The Lost Sea of the Exodus (2016); Franz, ABR (2000, 2007); Drews and Han, \"Dynamics of Wind Setdown at Suez and the Eastern Nile Delta,\" PLoS ONE (2010).\n\nThe Exodus journey pauses on the northern Gulf of Suez working line at this pin. The rival crossing pins below are proposals only; the pause does not decide which sea Israel crossed."
+   }
+  },
+  "summary": {
+   "en": "The Bible says God opened Yam Suph, the \"Sea of Reeds,\" so Israel could walk through, and that the water came back over Egypt's chariots. Followers of Jesus and Jewish and Christian scholars who believe that this really happened still disagree about which sea it was."
+  },
+  "citations": [
+   "cit-byers-exodus-crossing-2006",
+   "cit-hoffmeier-ancient-israel-sinai",
+   "cit-ref-kitchen",
+   "cit-franz-sinai-arabia-2000",
+   "cit-hoffmeier-tynbul-2022",
+   "cit-fritz-lost-sea-2016",
+   "cit-franz-not-lawz-2007",
+   "cit-drews-han-2010",
+   "cit-etopo-2022"
+  ],
+  "candidates": [
+   {
+    "id": "cand-crossing-ballah",
+    "label": {
+     "en": "Ballah Lakes (former), Egypt's eastern frontier"
+    },
+    "lat": 30.7,
+    "lon": 32.3,
+    "confidence": "medium",
+    "citations": [
+     "cit-hoffmeier-tynbul-2022",
+     "cit-hoffmeier-ancient-israel-sinai",
+     "cit-byers-exodus-crossing-2006"
+    ],
+    "note": {
+     "en": "Some Bible-believing Egyptologists think Israel crossed a large reedy lake that once lay on Egypt's eastern border, in a place now called the Ballah Lakes."
+    },
+    "advocates": [
+     {
+      "name": "James K. Hoffmeier",
+      "citationIds": [
+       "cit-hoffmeier-ancient-israel-sinai",
+       "cit-hoffmeier-tynbul-2022"
+      ]
+     },
+     {
+      "name": "Gary Byers",
+      "citationIds": [
+       "cit-byers-exodus-crossing-2006"
+      ]
+     },
+     {
+      "name": "Bryant G. Wood",
+      "citationIds": [
+       "cit-wood-horeb-2008"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Some Bible-believing Egyptologists think Israel crossed a large reedy lake that once lay on Egypt's eastern border, in a place now called the Ballah Lakes.\n\nWhat was found. Egyptian texts speak of p3 twfy, a papyrus marsh in this frontier. The Hebrew word suph is likely related to that Egyptian word for reed. Digs and soil studies in North Sinai show that a real lake, fed by a branch of the Nile, once lay here, with forts nearby. No one has found the crossing itself.\n\nWhat it might mean. This would put the miracle close to Egypt, after Israel turned back as Exodus 14 says, and it would keep the next long walk inside the Sinai Peninsula.\n\nWhat's still uncertain. Whether this lake is the Yam Suph of Exodus 14, or only one reedy body of water in a region that had several.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): the nearest isthmus water on this transect is about 1.6 km across and about 2.3 m deep. The steepest step is about 0.3 percent, walkable for people, flocks, and carts if the bed were bare. These are shallow lakes, not the open Red Sea. A cell is about 1.8 km, so a narrow bank can disappear into one step. This is not evidence the water parted.\n\nSources. Hoffmeier 2005 and 2022; Byers 2006; Wood 2008 (he uses this crossing, then a different mountain)."
+    }
+   },
+   {
+    "id": "cand-crossing-great-bitter-lake",
+    "label": {
+     "en": "Great Bitter Lake, Egypt's eastern border"
+    },
+    "lat": 30.33275,
+    "lon": 32.37461,
+    "confidence": "medium",
+    "citations": [
+     "cit-geonames-351834",
+     "cit-byers-exodus-crossing-2006",
+     "cit-franz-sinai-arabia-2000",
+     "cit-ref-kitchen"
+    ],
+    "note": {
+     "en": "Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah."
+    },
+    "advocates": [
+     {
+      "name": "Kenneth A. Kitchen",
+      "citationIds": [
+       "cit-ref-kitchen",
+       "cit-byers-exodus-crossing-2006"
+      ]
+     },
+     {
+      "name": "Menashe Har-El",
+      "citationIds": [
+       "cit-franz-sinai-arabia-2000"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "groupId": "group-crossing-isthmus-lakes",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 9.6 km shore to shore. The deepest cell is about 74 m. The steepest step, at the west edge, is about 4.4 percent, so the slope itself is walkable for people, flocks, and carts if the bed were bare. That depth is below the 50 m line of the shallow wind studies already cited. The modern lake was enlarged for the Suez Canal, and a 1.8 km cell can exaggerate a narrow channel. This is not the open Red Sea, and it is not evidence the water parted.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
+    }
+   },
+   {
+    "id": "cand-crossing-lake-timsah",
+    "label": {
+     "en": "Lake Timsah, Egypt's eastern border"
+    },
+    "lat": 30.57857,
+    "lon": 32.28684,
+    "confidence": "medium",
+    "citations": [
+     "cit-geonames-347281",
+     "cit-byers-exodus-crossing-2006"
+    ],
+    "note": {
+     "en": "Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah."
+    },
+    "pinPrecision": "region",
+    "groupId": "group-crossing-isthmus-lakes",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 1.6 km across and about 2.5 m deep. The steepest step is about 0.5 percent, walkable for people, flocks, and carts if the bed were bare. This is a shallow isthmus lake, not the open Red Sea. A cell is about 1.8 km. This is not evidence the water parted.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
+    }
+   },
+   {
+    "id": "cand-crossing-gulf-of-suez",
+    "label": {
+     "en": "Northern Gulf of Suez, near Suez"
+    },
+    "lat": 29.97371,
+    "lon": 32.52627,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-359796",
+     "cit-byers-exodus-crossing-2006"
+    ],
+    "note": {
+     "en": "Because later Bibles say \"Red Sea,\" many older maps put the crossing at the top of the Gulf of Suez."
+    },
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Because later Bibles say \"Red Sea,\" many older maps put the crossing at the top of the Gulf of Suez.\n\nWhat was found. A real gulf. The older maps. Recent work on the Exodus place names has not given this shore strong support.\n\nWhat it might mean. It would still keep Sinai in the southern peninsula, along the old pilgrim road down the west coast to St Catherine's.\n\nWhat's still uncertain. Whether this was ever more than a later reading of the words \"Red Sea.\"\n\nSeafloor profile (ETOPO 2022, 60 arc-second): an east-west line at 29.875 N is about 11.2 km of open water and about 27 m deep. The steepest step is about 0.9 percent. If that seabed were bare, people, flocks, and carts could walk it. This depth sits in the range the shallow wind studies discuss. A cell is about 1.8 km, so a cliff narrower than that would not show. This profiles the gulf. It does not decide that Israel crossed here.\n\nSources. Byers 2006; the app's own current Exodus route note."
+    }
+   },
+   {
+    "id": "cand-crossing-nuweiba",
+    "label": {
+     "en": "Nuweiba beach, Gulf of Aqaba"
+    },
+    "lat": 29.04681,
+    "lon": 34.6634,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-350893",
+     "cit-franz-sinai-arabia-2000",
+     "cit-franz-not-lawz-2007",
+     "cit-fritz-lost-sea-2016",
+     "cit-wyatt-chariot-wheels"
+    ],
+    "note": {
+     "en": "Some explorers and a geographer who believe the Exodus was real argue that Israel crossed the Gulf of Aqaba at the beach of Nuweiba, on a long underwater slope, and then entered Midian."
+    },
+    "advocates": [
+     {
+      "name": "Ron Wyatt",
+      "citationIds": [
+       "cit-wyatt-chariot-wheels",
+       "cit-franz-sinai-arabia-2000"
+      ]
+     },
+     {
+      "name": "Lennart Moller",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Glen A. Fritz",
+      "citationIds": [
+       "cit-fritz-lost-sea-2016"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Some explorers and a geographer who believe the Exodus was real argue that Israel crossed the Gulf of Aqaba at the beach of Nuweiba, on a long underwater slope, and then entered Midian.\n\nWhat was found. A wide beach and a seafloor that goes down about 850 meters (nearly 2,800 feet) before it rises toward Saudi Arabia. That is not a shallow land bridge. Pictures of coral shapes, and claims about chariot parts, are treated in a separate card.\n\nWhat it might mean. If this is the right sea, Mount Sinai would lie east of the gulf, and the walk from the Nile would have been much longer than the lake-crossing maps allow.\n\nWhat's still uncertain. Whether the Bible's Yam Suph in Exodus 14 is this deep gulf or the reedy lakes near Egypt. Christian researchers who believe the crossing happened are on both sides of that question.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 14.6 km shore to shore and about 828 m deep. On the Sinai side the bed drops at about 7 to 12 percent (people and flocks; carts struggle), then flattens near the floor. On the Arabian side one 1.6 km cell rises about 440 m, about 27 percent, and the next cell about 17 percent. That is steeper than a road for a company with flocks and carts. The cell can hide a cliff. This depth is far outside the shallow wind studies. A bare seabed this deep would be a walls-of-water crossing, not a drained marsh. This is not evidence the water parted.\n\nSources. Fritz 2016; Wyatt Archaeological Research (as a claim); Franz 2007 (critique, including the depth and the travel time)."
+    }
+   },
+   {
+    "id": "cand-crossing-strait-of-tiran",
+    "label": {
+     "en": "Strait of Tiran, mouth of the Gulf of Aqaba"
+    },
+    "lat": 28.02358,
+    "lon": 34.47072,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-101359",
+     "cit-franz-not-lawz-2007"
+    ],
+    "note": {
+     "en": "A second Gulf of Aqaba proposal puts the crossing at the Strait of Tiran, at the mouth of the gulf, and then still looks for Sinai at Jebel al-Lawz."
+    },
+    "advocates": [
+     {
+      "name": "Jim Irwin",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Bob Cornuke",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Larry Williams",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. A second Gulf of Aqaba proposal puts the crossing at the Strait of Tiran, at the mouth of the gulf, and then still looks for Sinai at Jebel al-Lawz.\n\nWhat was found. A real strait between Sinai and Tiran Island. No published excavation has produced Exodus remains there.\n\nWhat it might mean. Like Nuweiba, this is a \"sea in the east, mountain in Midian\" map, but it uses a different crossing point.\n\nWhat's still uncertain. The same big question as Nuweiba: whether Exodus 14 is about this gulf at all.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): a straight line through the pin crosses about 18 km of deep water, down to about 972 m. That line is the trough, not the island crossing. At 28.008 N the western channel, from the Sinai shore to Tiran Island, is about 6.6 km and about 335 m deep, with steps of about 8 to 13 percent. East of the island the same latitude stays shallower than 50 m for about 20 km, with slopes under 2 percent. The grid cannot see reef channels. This is not evidence the water parted.\n\nSources. Franz 2007, describing the Irwin, Cornuke, and Williams group; Blum 1998 as a popular account of that search."
+    }
+   },
+   {
+    "id": "cand-crossing-head-of-aqaba",
+    "label": {
+     "en": "Head of the Gulf of Aqaba, near Eilat and Aqaba"
+    },
+    "lat": 29.55805,
+    "lon": 34.94821,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-295277",
+     "cit-fritz-lost-sea-2016",
+     "cit-turpin-sinai-2022"
+    ],
+    "note": {
+     "en": "Colin Humphreys, a Christian scientist, argued that Israel crossed near the north end of the Gulf of Aqaba, where reeds still grow at freshwater springs, and then walked south into Midian."
+    },
+    "advocates": [
+     {
+      "name": "Colin Humphreys",
+      "citationIds": [
+       "cit-fritz-lost-sea-2016",
+       "cit-turpin-sinai-2022"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Colin Humphreys, a Christian scientist, argued that Israel crossed near the north end of the Gulf of Aqaba, where reeds still grow at freshwater springs, and then walked south into Midian.\n\nWhat was found. A real gulf head between modern Eilat and Aqaba, with springs and reeds reported there. No excavated crossing lane.\n\nWhat it might mean. This pairing is meant to go with a volcanic mountain farther south in Arabia, Hala-'l Badr, not with Jebel al-Lawz.\n\nWhat's still uncertain. Whether the crossing was here, and whether Sinai was a volcano (many conservative readers treat the fire on the mountain as God's own appearing, not as an eruption).\n\nSeafloor profile (ETOPO 2022, 60 arc-second): measured across the width at the tip, near 29.55 N, the water is about 4.8 km shore to shore and about 35 m deep, with shore steps of about 5 to 7 percent. If that bed were bare, people, flocks, and carts could walk it. About 3 km south the same grid is already about 230 m deep, and near 29.50 N about 440 m, with side slopes past 25 percent. The gentle tip is only the last few kilometers of the gulf. A cell is about 1.8 km. The long 24 km axis of the gulf is not the crossing distance. This is not evidence the water parted.\n\nSources. Humphreys 2003; Turpin 2022 (summary and critique); Fritz's essay on the volcano theory."
+    }
+   }
+  ]
+ },
+ {
   "id": "site-mount-sinai",
   "ancientName": {
    "en": "Mount Sinai (Horeb)"
@@ -444,39 +727,462 @@
   "candidates": [
    {
     "label": {
-     "en": "Jebel Musa / St Catherine — traditional southern Sinai"
+     "en": "Jebel Musa (St Catherine's), southern Sinai"
     },
     "lat": 28.5394,
     "lon": 33.975,
     "confidence": "legendary",
     "citations": [
      "cit-ot-mount-sinai",
-     "cit-ref-sacred-bridge"
-    ]
+     "cit-ref-sacred-bridge",
+     "cit-geonames-351820",
+     "cit-ngo-shanks-sinai-2025"
+    ],
+    "id": "cand-sinai-jebel-musa",
+    "note": {
+     "en": "For many centuries, Christian pilgrims have honored Jebel Musa, the \"Mountain of Moses,\" in southern Sinai, where St Catherine's Monastery stands. Some Bible scholars who work in this same area prefer the nearby peak Ras Safsafa, because a wide plain lies at its foot."
+    },
+    "advocates": [
+     {
+      "name": "Kenneth A. Kitchen",
+      "citationIds": [
+       "cit-ref-kitchen"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "groupId": "group-sinai-musa-safsafa",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. For many centuries, Christian pilgrims have honored Jebel Musa, the \"Mountain of Moses,\" in southern Sinai, where St Catherine's Monastery stands. Some Bible scholars who work in this same area prefer the nearby peak Ras Safsafa, because a wide plain lies at its foot.\n\nWhat was found. A monastery with a very long memory, pilgrimage paths, and the er-Raha plain below Ras Safsafa. No ancient sign that says \"this is Mount Sinai.\"\n\nWhat it might mean. Kenneth Kitchen and James Hoffmeier, both of whom defend the Exodus as history, think the right region is this southern cluster of mountains. Kitchen says we cannot be certain of the exact peak, but he finds the Musa / Safsafa pair a better place for a great camp than Jebel Serbal.\n\nWhat's still uncertain. The exact summit. Other faithful researchers look farther north in the peninsula, or east in Midian.\n\nSources. Kitchen 2003, pp. 269-270, 274, as quoted; Hoffmeier 2005, as reported in reviews; Shanks / Ngo on the later tradition; GeoNames 351820; OpenBible.info for Ras Safsafa."
+    }
+   },
+   {
+    "id": "cand-sinai-ras-safsafa",
+    "label": {
+     "en": "Ras Safsafa (Willow Peak), beside Jebel Musa"
+    },
+    "lat": 28.555556,
+    "lon": 33.967222,
+    "confidence": "disputed",
+    "citations": [
+     "cit-openbible-ras-es-safsafeh",
+     "cit-hoffmeier-ancient-israel-sinai",
+     "cit-ref-kitchen"
+    ],
+    "note": {
+     "en": "For many centuries, Christian pilgrims have honored Jebel Musa, the \"Mountain of Moses,\" in southern Sinai, where St Catherine's Monastery stands. Some Bible scholars who work in this same area prefer the nearby peak Ras Safsafa, because a wide plain lies at its foot."
+    },
+    "advocates": [
+     {
+      "name": "James K. Hoffmeier",
+      "citationIds": [
+       "cit-hoffmeier-ancient-israel-sinai"
+      ]
+     },
+     {
+      "name": "Kenneth A. Kitchen",
+      "citationIds": [
+       "cit-ref-kitchen"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "groupId": "group-sinai-musa-safsafa",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. For many centuries, Christian pilgrims have honored Jebel Musa, the \"Mountain of Moses,\" in southern Sinai, where St Catherine's Monastery stands. Some Bible scholars who work in this same area prefer the nearby peak Ras Safsafa, because a wide plain lies at its foot.\n\nWhat was found. A monastery with a very long memory, pilgrimage paths, and the er-Raha plain below Ras Safsafa. No ancient sign that says \"this is Mount Sinai.\"\n\nWhat it might mean. Kenneth Kitchen and James Hoffmeier, both of whom defend the Exodus as history, think the right region is this southern cluster of mountains. Kitchen says we cannot be certain of the exact peak, but he finds the Musa / Safsafa pair a better place for a great camp than Jebel Serbal.\n\nWhat's still uncertain. The exact summit. Other faithful researchers look farther north in the peninsula, or east in Midian.\n\nSources. Kitchen 2003, pp. 269-270, 274, as quoted; Hoffmeier 2005, as reported in reviews; Shanks / Ngo on the later tradition; GeoNames 351820; OpenBible.info for Ras Safsafa."
+    }
+   },
+   {
+    "id": "cand-sinai-jebel-serbal",
+    "label": {
+     "en": "Jebel Serbal, above Wadi Feiran"
+    },
+    "lat": 28.646389,
+    "lon": 33.651667,
+    "confidence": "disputed",
+    "citations": [
+     "cit-openbible-jebel-serbal",
+     "cit-hoffmeier-ancient-israel-sinai",
+     "cit-ref-kitchen"
+    ],
+    "note": {
+     "en": "Jebel Serbal is another high mountain in southern Sinai, above the oasis of Wadi Feiran. Some early Christian memory, and some later scholars, have pointed here instead of Jebel Musa."
+    },
+    "advocates": [
+     {
+      "name": "James K. Hoffmeier",
+      "citationIds": [
+       "cit-hoffmeier-ancient-israel-sinai"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Jebel Serbal is another high mountain in southern Sinai, above the oasis of Wadi Feiran. Some early Christian memory, and some later scholars, have pointed here instead of Jebel Musa.\n\nWhat was found. A steep, striking mountain beside a major oasis. Kitchen notes that the open ground in the wadi is a long way from the peaks, which would make a hard walk for Moses in the story of going up and down the mountain.\n\nWhat it might mean. It stays in the same southern region Hoffmeier and Kitchen favor, as a rival peak, not as a different country.\n\nWhat's still uncertain. Whether this, rather than Musa or Safsafa, is the summit.\n\nSources. Kitchen 2003: 269-270, as quoted; Hoffmeier 2005, as reported; OpenBible.info / GeoNames listings for the pin."
+    }
+   },
+   {
+    "id": "cand-sinai-jebel-sin-bishar",
+    "label": {
+     "en": "Jebel Sin Bishar, west-central Sinai"
+    },
+    "lat": 29.67164,
+    "lon": 32.96119,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-347908",
+     "cit-franz-sinai-arabia-2000",
+     "cit-turpin-sinai-2022"
+    ],
+    "note": {
+     "en": "The Israeli geographer Menashe Har-El, and later Gordon Franz, argued that Mount Sinai is Jebel Sin Bishar in west-central Sinai, not far from Egypt."
+    },
+    "advocates": [
+     {
+      "name": "Menashe Har-El",
+      "citationIds": [
+       "cit-franz-sinai-arabia-2000"
+      ]
+     },
+     {
+      "name": "Gordon Franz",
+      "citationIds": [
+       "cit-franz-sinai-arabia-2000"
+      ]
+     },
+     {
+      "name": "David Faiman",
+      "citationIds": [
+       "cit-franz-sinai-arabia-2000"
+      ]
+     },
+     {
+      "name": "Carl G. Rasmussen",
+      "citationIds": [
+       "cit-rasmussen-niv-atlas-1989"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. The Israeli geographer Menashe Har-El, and later Gordon Franz, argued that Mount Sinai is Jebel Sin Bishar in west-central Sinai, not far from Egypt.\n\nWhat was found. A mountain that stands out from its surroundings without being a giant. Har-El reported graves, pottery, and piles of stones at the base. This research pass did not independently re-check those field details in a later excavation report.\n\nWhat it might mean. Franz thinks this peak can fit an 11-day walk to Kadesh at Ain el-Qudeirat, and that it keeps Sinai in the peninsula, which he argues is where Paul's \"Arabia\" also reached. It is often paired with a crossing at the Bitter Lakes.\n\nWhat's still uncertain. Other conservative scholars want a mountain farther south (Hoffmeier, Kitchen) or farther east, still in the peninsula but closer to Midian (Wood). The name \"Sin\" in the mountain is suggestive, not a proof.\n\nSources. Har-El 1983; Franz 2000 and 2013; Rasmussen 1989; GeoNames 347908."
+    }
+   },
+   {
+    "id": "cand-sinai-hashem-el-tarif",
+    "label": {
+     "en": "Hashem el-Tarif (Gebel Khashm et-Tarif), eastern Sinai"
+    },
+    "lat": 29.669217,
+    "lon": 34.633411,
+    "confidence": "disputed",
+    "citations": [
+     "cit-openbible-jebel-hashem-el-tarif",
+     "cit-wood-horeb-2008"
+    ],
+    "note": {
+     "en": "Bryant Wood and a team from the Associates for Biblical Research visited Gebel Khashm et-Tarif in 2007 and argued that it fits the Bible's clues for Sinai better than the other proposals."
+    },
+    "advocates": [
+     {
+      "name": "Bryant G. Wood",
+      "citationIds": [
+       "cit-wood-horeb-2008"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Bryant Wood and a team from the Associates for Biblical Research visited Gebel Khashm et-Tarif in 2007 and argued that it fits the Bible's clues for Sinai better than the other proposals.\n\nWhat was found. A mountain about 22 miles west-northwest of the north end of the Gulf of Aqaba, with a wide plain, burial cairns on top, and stone structures and animal figures around the base. This was a survey visit, not a long city dig.\n\nWhat it might mean. Wood pairs this peak with a Ballah Lakes crossing, then a walk east across the peninsula on an old central highway. He thinks Moses could have grazed flocks here, met Aaron here, and then reached Kadesh in 11 days.\n\nWhat's still uncertain. Those \"fits\" depend on how one maps the highway, the Wilderness of Paran, and Mount Seir. Other faithful maps still point south or east.\n\nSources. Wood, ABR, 17 Nov 2008 and 4 Apr 2008; Avner 1984, as cited by Wood for the desert figures; OpenBible.info pin 29.669217, 34.633411."
+    }
    },
    {
     "label": {
-     "en": "Jebel al-Lawz (NW Arabia) — minority proposal"
+     "en": "Har Karkom, Negev (Anati's proposal)"
+    },
+    "lat": 30.28616,
+    "lon": 34.74478,
+    "confidence": "disputed",
+    "citations": [
+     "cit-ot-mount-sinai",
+     "cit-ref-sacred-bridge",
+     "cit-geonames-294586",
+     "cit-anati-where-sinai-2003"
+    ],
+    "id": "cand-sinai-har-karkom",
+    "note": {
+     "en": "Emmanuel Anati, who surveyed this ridge in the Negev for many years, believes it is the holy mountain behind the Sinai story. He found a real ancient worship site. The dates of that site are much earlier than the Exodus dates used by most conservative scholars."
+    },
+    "advocates": [
+     {
+      "name": "Emmanuel Anati",
+      "citationIds": [
+       "cit-anati-where-sinai-2003"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Emmanuel Anati, who surveyed this ridge in the Negev for many years, believes it is the holy mountain behind the Sinai story. He found a real ancient worship site. The dates of that site are much earlier than the Exodus dates used by most conservative scholars.\n\nWhat was found. A plateau with pillars, stone circles, altars, and a very large number of rock drawings, used in a big way in the fourth and third millennia BC. Anati himself says the mountain was empty in the 13th century BC, and for centuries before and after.\n\nWhat it might mean. This may have been a desert holy mountain for a very long time. Anati thinks the biblical writers were remembering this place, and he moves the Exodus many centuries earlier so the dates will fit. Scholars who keep a 15th- or 13th-century Exodus cannot follow him there, even when they respect his survey.\n\nWhat's still uncertain. Whether this ridge is Sinai at all. A holy mountain is not the same thing as the mountain of the law in Moses' lifetime.\n\nSources. Anati 2003; Shanks, reported in BAR / Bible History Daily; GeoNames 294586."
+    }
+   },
+   {
+    "label": {
+     "en": "Jebel al-Lawz, NW Arabia"
     },
     "lat": 28.6542,
     "lon": 35.3058,
     "confidence": "disputed",
     "citations": [
      "cit-ot-mount-sinai",
-     "cit-ref-sacred-bridge"
-    ]
+     "cit-ref-sacred-bridge",
+     "cit-franz-sinai-arabia-2000",
+     "cit-franz-not-lawz-2007"
+    ],
+    "id": "cand-sinai-jebel-al-lawz",
+    "note": {
+     "en": "Since the 1980s, popular books and films have said Mount Sinai is in northwest Saudi Arabia, at Jebel al-Lawz or at the darker neighboring peak, Jabal Maqla, the \"Burnt Mountain.\" Christian archaeologists who also believe the Exodus have examined those claims and have not found them convincing."
+    },
+    "advocates": [
+     {
+      "name": "Ron Wyatt",
+      "citationIds": [
+       "cit-franz-sinai-arabia-2000",
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Lennart Moller",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Bob Cornuke",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Larry Williams",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "groupId": "group-sinai-lawz-maqla",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Since the 1980s, popular books and films have said Mount Sinai is in northwest Saudi Arabia, at Jebel al-Lawz or at the darker neighboring peak, Jabal Maqla, the \"Burnt Mountain.\" Christian archaeologists who also believe the Exodus have examined those claims and have not found them convincing.\n\nWhat was found. Two real mountains, about seven kilometers apart. Visitors have photographed a black rock cap, rock drawings of cattle, stone rows, a split rock, and a \"cave of Moses\" near al-Bad'. There has been no published, licensed excavation that shows these features belong to Moses' time. Gordon Franz concluded that the cattle drawings are much older than Moses, that the cave was cut much later, and that the stone \"altar\" and columns are Nabatean, from many centuries after the Exodus.\n\nWhat it might mean. The proposal tries to honor texts that connect Moses with Midian and Paul with \"Arabia.\" Franz and Hoffmeier reply that Midian is where Moses lived as a shepherd, but that the Bible does not say the mountain itself stood in Midian, and that in Paul's day \"Arabia\" included the Sinai Peninsula.\n\nWhat's still uncertain. Access is limited, so a full modern excavation has not settled the surface claims. Even so, the published geographical and archaeological case for this being Sinai has not been made, in the judgment of the conservative scholars who have written it up most carefully.\n\nSources. Franz, ABR 2000, 2007, and 2013; Hoffmeier 2005, as quoted; Kitchen 2003: 274, as quoted; GeoNames 104399 (Maqla); the app's existing Lawz pin."
+    }
    },
    {
+    "id": "cand-sinai-jabal-maqla",
     "label": {
-     "en": "Har Karkom (Negev) — Anati proposal"
+     "en": "Jabal Maqla ('Burnt Mountain'), NW Arabia"
     },
-    "lat": 30.311,
-    "lon": 34.743,
+    "lat": 28.59674,
+    "lon": 35.33549,
     "confidence": "disputed",
     "citations": [
-     "cit-ot-mount-sinai",
-     "cit-ref-sacred-bridge"
-    ]
+     "cit-geonames-104399",
+     "cit-franz-not-lawz-2007",
+     "cit-wyatt-chariot-wheels"
+    ],
+    "note": {
+     "en": "Since the 1980s, popular books and films have said Mount Sinai is in northwest Saudi Arabia, at Jebel al-Lawz or at the darker neighboring peak, Jabal Maqla, the \"Burnt Mountain.\" Christian archaeologists who also believe the Exodus have examined those claims and have not found them convincing."
+    },
+    "advocates": [
+     {
+      "name": "Ron Wyatt",
+      "citationIds": [
+       "cit-wyatt-chariot-wheels",
+       "cit-franz-not-lawz-2007"
+      ]
+     },
+     {
+      "name": "Lennart Moller",
+      "citationIds": [
+       "cit-franz-not-lawz-2007"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "groupId": "group-sinai-lawz-maqla",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Since the 1980s, popular books and films have said Mount Sinai is in northwest Saudi Arabia, at Jebel al-Lawz or at the darker neighboring peak, Jabal Maqla, the \"Burnt Mountain.\" Christian archaeologists who also believe the Exodus have examined those claims and have not found them convincing.\n\nWhat was found. Two real mountains, about seven kilometers apart. Visitors have photographed a black rock cap, rock drawings of cattle, stone rows, a split rock, and a \"cave of Moses\" near al-Bad'. There has been no published, licensed excavation that shows these features belong to Moses' time. Gordon Franz concluded that the cattle drawings are much older than Moses, that the cave was cut much later, and that the stone \"altar\" and columns are Nabatean, from many centuries after the Exodus.\n\nWhat it might mean. The proposal tries to honor texts that connect Moses with Midian and Paul with \"Arabia.\" Franz and Hoffmeier reply that Midian is where Moses lived as a shepherd, but that the Bible does not say the mountain itself stood in Midian, and that in Paul's day \"Arabia\" included the Sinai Peninsula.\n\nWhat's still uncertain. Access is limited, so a full modern excavation has not settled the surface claims. Even so, the published geographical and archaeological case for this being Sinai has not been made, in the judgment of the conservative scholars who have written it up most carefully.\n\nSources. Franz, ABR 2000, 2007, and 2013; Hoffmeier 2005, as quoted; Kitchen 2003: 274, as quoted; GeoNames 104399 (Maqla); the app's existing Lawz pin."
+    }
+   },
+   {
+    "id": "cand-sinai-hala-l-badr",
+    "label": {
+     "en": "Hala-'l Badr (Hallat al-Badr), NW Arabia"
+    },
+    "lat": 27.25,
+    "lon": 37.235,
+    "confidence": "disputed",
+    "citations": [
+     "cit-wiki-hala-l-badr",
+     "cit-fritz-lost-sea-2016",
+     "cit-turpin-sinai-2022"
+    ],
+    "note": {
+     "en": "Colin Humphreys argued that the fire, cloud, and shaking at Sinai sound like a volcano, and he pointed to Hala-'l Badr, a volcanic cone in northwest Saudi Arabia, in the land of Midian."
+    },
+    "advocates": [
+     {
+      "name": "Colin Humphreys",
+      "citationIds": [
+       "cit-fritz-lost-sea-2016",
+       "cit-turpin-sinai-2022"
+      ]
+     }
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Colin Humphreys argued that the fire, cloud, and shaking at Sinai sound like a volcano, and he pointed to Hala-'l Badr, a volcanic cone in northwest Saudi Arabia, in the land of Midian.\n\nWhat was found. A real volcano. Some later writers have described nearby desert structures and inscriptions, but no dig has identified the cone as Mount Sinai.\n\nWhat it might mean. If one reads Exodus 19 as a volcanic eruption, a mountain in Midian becomes attractive. Many conservative readers instead read that chapter as God himself appearing in fire, which would not require a volcano and would not force the mountain out of the peninsula.\n\nWhat's still uncertain. The reading of the fire, the travel times, and the crossing Humphreys pairs with it (the head of the Gulf of Aqaba).\n\nSources. Humphreys 2003; Turpin 2022; Fritz's critique of the volcano route; Wikipedia \"Hala-'l Badr\" for the pin 27.25, 37.235 (do not use the unrelated GeoNames \"Jabal al Badr\" in Riyadh)."
+    }
+   },
+   {
+    "id": "cand-sinai-jebel-baghir",
+    "label": {
+     "en": "Jebel Baghir (Jebel en-Nur), Jordan"
+    },
+    "lat": 29.59911,
+    "lon": 35.14342,
+    "confidence": "disputed",
+    "citations": [
+     "cit-geonames-250814",
+     "cit-beke-sinai-arabia-1878"
+    ],
+    "note": {
+     "en": "Long before the modern Saudi videos, a 19th-century explorer named Charles Beke argued that Sinai stood in Arabia. In 1874 he visited Jebel Baghir, also called the \"Mountain of Light,\" just northeast of the head of the Gulf of Aqaba."
+    },
+    "advocates": [
+     {
+      "name": "Charles T. Beke",
+      "citationIds": [
+       "cit-beke-sinai-arabia-1878"
+      ]
+     }
+    ],
+    "pinPrecision": "summit",
+    "claimStatus": "identification-disputed",
+    "body": {
+     "en": "In short. Long before the modern Saudi videos, a 19th-century explorer named Charles Beke argued that Sinai stood in Arabia. In 1874 he visited Jebel Baghir, also called the \"Mountain of Light,\" just northeast of the head of the Gulf of Aqaba.\n\nWhat was found. A travel account, not a modern excavation. Beke even gave up an earlier idea that the mountain had to be a volcano after he saw the place.\n\nWhat it might mean. The \"Sinai in Arabia\" idea is older than Ron Wyatt, and it has been discussed and tested for a long time.\n\nWhat's still uncertain. There is still no archaeological proof that this ridge is Sinai.\n\nSources. Beke 1878; Franz 2000 (on the older Midian proposals); GeoNames 250814."
+    }
+   }
+  ]
+ },
+ {
+  "id": "site-rephidim-wadi-feiran",
+  "ancientName": {
+   "en": "Rephidim"
+  },
+  "modernName": {
+   "en": "Wadi Feiran region"
+  },
+  "modernLocation": {
+   "en": "Wadi Feiran oasis, southern Sinai Peninsula, Egypt"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 28.7777571,
+    "lon": 33.5224254
+   },
+   "confidence": "disputed",
+   "reviewStatus": "draft",
+   "citations": [
+    "cit-osm-wadi-feiran-540272916",
+    "cit-scripture-exodus-17-1-7"
+   ],
+   "disputes": {
+    "en": "Rephidim is named in Exodus 17:1-7 for the first striking of the rock and the battle with Amalek. Traditional maps place the region in Wadi Feiran; the exact boulder is not located. This pin is the OpenStreetMap centroid of the wadi, not a rock. A photographed split-rock near al-Bad in northwest Saudi Arabia is claimed in popular media; it has a separate atlas pin and is not this wadi, and the boulder is not located here."
+   }
+  },
+  "summary": {
+   "en": "Wilderness station where Israel fought Amalek and Moses struck the rock for water in Exodus 17:1-7, before Sinai. Rephidim is not Meribah at Kadesh in Numbers 20. The traditional region is Wadi Feiran; the boulder is disputed and not pinned."
+  },
+  "citations": [
+   "cit-scripture-exodus-17-1-7",
+   "cit-osm-wadi-feiran-540272916",
+   "cit-ot-exodus"
+  ],
+  "candidates": [
+   {
+    "id": "cand-rephidim-wadi-feiran",
+    "label": {
+     "en": "Wadi Feiran region (traditional)"
+    },
+    "lat": 28.7777571,
+    "lon": 33.5224254,
+    "confidence": "disputed",
+    "citations": [
+     "cit-osm-wadi-feiran-540272916",
+     "cit-scripture-exodus-17-1-7"
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed"
+   }
+  ]
+ },
+ {
+  "id": "site-al-bad-saudi-split-rock-claim",
+  "ancientName": {
+   "en": "Split-rock claim (al-Bad region)"
+  },
+  "modernName": {
+   "en": "al-Bad (Al Bada')"
+  },
+  "modernLocation": {
+   "en": "al-Bad town, Tabuk Province, Saudi Arabia"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 28.4841608,
+    "lon": 35.0141103
+   },
+   "confidence": "disputed",
+   "reviewStatus": "draft",
+   "citations": [
+    "cit-osm-al-bad-1237951657",
+    "cit-franz-not-lawz-2007"
+   ],
+   "disputes": {
+    "en": "Popular videos and tours identify a split rock near this town with Exodus 17. This pin is the OpenStreetMap node for the town of al-Bad, not the photographed boulder. Gordon Franz and others dispute the identification. Numbers 20 names a second strike at Kadesh, not here."
+   }
+  },
+  "summary": {
+   "en": "A modern Saudi Arabian claim ties a photographed split rock near al-Bad to Moses striking the rock in Exodus 17. Scholarly reviewers treat it as disputed; the app pins the town only because no gazetteer entry locates the boulder."
+  },
+  "citations": [
+   "cit-franz-not-lawz-2007",
+   "cit-osm-al-bad-1237951657"
+  ],
+  "candidates": [
+   {
+    "id": "cand-al-bad-town-split-rock-claim",
+    "label": {
+     "en": "al-Bad town (split-rock claim vicinity)"
+    },
+    "lat": 28.4841608,
+    "lon": 35.0141103,
+    "confidence": "disputed",
+    "citations": [
+     "cit-osm-al-bad-1237951657",
+     "cit-franz-not-lawz-2007"
+    ],
+    "pinPrecision": "town",
+    "claimStatus": "identification-disputed"
    }
   ]
  },
@@ -500,11 +1206,15 @@
    "reviewStatus": "self-reviewed",
    "citations": [
     "cit-ot-kadesh-barnea",
-    "cit-ref-sacred-bridge"
-   ]
+    "cit-ref-sacred-bridge",
+    "cit-scripture-numbers-20-1"
+   ],
+   "disputes": {
+    "en": "Kadesh-Barnea is disputed among Tell el-Qudeirat, Ain Qedeis, and other proposals. Numbers 20:1-13 names Meribah at Kadesh for the second water-from-the-rock event, distinct from the first strike at Rephidim in Exodus 17 (see site-rephidim-wadi-feiran). This pin does not mark Rephidim."
+   }
   },
   "summary": {
-   "en": "The wilderness base from which Israel sent spies into Canaan and where they lingered many years (Numbers 13; 20). Widely, though not universally, identified with the spring at Tell el-Qudeirat."
+   "en": "The wilderness base from which Israel sent spies into Canaan and where they lingered many years (Numbers 13; 20). Numbers 20:1-13 places Meribah and the second striking of the rock at Kadesh, distinct from the first strike at Rephidim in Exodus 17. Widely, though not universally, identified with the spring at Tell el-Qudeirat."
   },
   "citations": [
    "cit-ot-kadesh-barnea",
@@ -819,8 +1529,8 @@
     "label": {
      "en": "Broader lower Mesopotamia (plain of Shinar)"
     },
-    "lat": 32.0,
-    "lon": 45.0,
+    "lat": 32,
+    "lon": 45,
     "confidence": "medium",
     "citations": [
      "cit-flood-narrative",
