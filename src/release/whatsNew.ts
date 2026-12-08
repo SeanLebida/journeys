@@ -18,6 +18,27 @@ export interface WhatsNewRelease {
  */
 export const RELEASES: WhatsNewRelease[] = [
   {
+    version: '0.3.32',
+    steps: [
+      {
+        title: 'Hezekiah from Lachish to Jerusalem',
+        body: "Hezekiah's story now walks from Lachish to Jerusalem on the map.",
+      },
+      {
+        title: 'New finds beside Scripture',
+        body: "Priestly blessing on silver, Balaam's name, Belshazzar, a Jewish temple in Egypt, and the Great Isaiah Scroll are new cards.",
+      },
+      {
+        title: 'Campaigns, cities, and warnings',
+        body: "Shishak's campaign, Ekron, ivory from Samaria, the temple warning, and a Jerusalem synagogue inscription join the finds list.",
+      },
+      {
+        title: 'Sinai on the map',
+        body: 'An Egyptian mining temple at Serabit el-Khadim appears in Sinai.',
+      },
+    ],
+  },
+  {
     version: '0.3.31',
     steps: [
       {
