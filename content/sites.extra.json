@@ -3779,5 +3779,191 @@
     ]
    }
   ]
+ },
+ {
+  "id": "site-deir-alla",
+  "ancientName": {
+   "en": "Deir 'Alla (Balaam inscription)"
+  },
+  "modernName": {
+   "en": "Tell Deir 'Alla"
+  },
+  "modernLocation": {
+   "en": "Jordan Valley, Balqa Governorate, Jordan (atlas site only — not on the Exodus or Hezekiah journeys)"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 32.1969599,
+    "lon": 35.6211243
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-tell-deir-alla-1193921629",
+    "cit-schol-hoftijzer-deir-alla-1976"
+   ]
+  },
+  "summary": {
+   "en": "A ruined tell on the Jordan's east bank where excavators recovered plaster wall texts naming Balaam son of Beor, a seer. The plaster story is not the Numbers 22-24 narrative; it is extra-biblical testimony that the name circulated in the region."
+  },
+  "citations": [
+   "cit-schol-hoftijzer-deir-alla-1976",
+   "cit-ref-sacred-bridge"
+  ]
+ },
+ {
+  "id": "site-elephantine",
+  "ancientName": {
+   "en": "Elephantine (Yeb)"
+  },
+  "modernName": {
+   "en": "Elephantine Island"
+  },
+  "modernLocation": {
+   "en": "Aswan, Egypt (atlas site only — not on the return journey route)"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 24.0910553,
+    "lon": 32.890111
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-elephantine-5772018",
+    "cit-schol-porten-archives-elephantine"
+   ]
+  },
+  "summary": {
+   "en": "A Nile island at the first cataract where Aramaic papyri document a Jewish garrison and a temple of YHW in the fifth century BC — contemporaneous with the Ezra-Nehemiah era but not evidence for every reform those books describe."
+  },
+  "citations": [
+   "cit-schol-porten-archives-elephantine",
+   "cit-arch-elephantine-tad-a4-7"
+  ]
+ },
+ {
+  "id": "site-qumran",
+  "ancientName": {
+   "en": "Qumran"
+  },
+  "modernName": {
+   "en": "Khirbet Qumran"
+  },
+  "modernLocation": {
+   "en": "West Bank, northwest of the Dead Sea (Cave 1 and the settlement tell)"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 31.7410594,
+    "lon": 35.4590325
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-qumran-611895589",
+    "cit-schol-ulrich-flint-djd32-isaiah"
+   ]
+  },
+  "summary": {
+   "en": "The ruin and caves above the northwest Dead Sea where the Dead Sea Scrolls were recovered, including the nearly complete Great Isaiah Scroll from Cave 1 — a copy of Isaiah from the second century BC, not a relic from the prophet's own time."
+  },
+  "citations": [
+   "cit-schol-ulrich-flint-djd32-isaiah",
+   "cit-exc-qumran-de-vaulx"
+  ]
+ },
+ {
+  "id": "site-serabit-el-khadim",
+  "ancientName": {
+   "en": "Serabit el-Khadim"
+  },
+  "modernName": {
+   "en": "Serabit el-Khadim"
+  },
+  "modernLocation": {
+   "en": "Southwest Sinai, Egypt — Egyptian turquoise-mining temple (atlas only; not an Israelite camp or a Mount Sinai candidate)"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 29.0369982,
+    "lon": 33.4602356
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-serabit-el-khadim-5557995940",
+    "cit-exc-petrie-researches-sinai"
+   ]
+  },
+  "summary": {
+   "en": "An Egyptian Middle Kingdom through New Kingdom mining temple in western Sinai, famous for early alphabetic (Proto-Sinaitic) inscriptions in the turquoise district. Real archaeology on the peninsula — not a vote for any identification of Mount Sinai."
+  },
+  "citations": [
+   "cit-exc-petrie-researches-sinai",
+   "cit-schol-gardiner-peet-cerny-sinai-inscriptions"
+  ]
+ },
+ {
+  "id": "site-karnak",
+  "ancientName": {
+   "en": "Karnak (Ipet-isut)"
+  },
+  "modernName": {
+   "en": "Karnak temple precinct, Luxor"
+  },
+  "modernLocation": {
+   "en": "East bank of the Nile at Luxor, Egypt — the Bubastite portal is on the northern outer wall of the Amun temple"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 25.7196939,
+    "lon": 32.6527265
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-karnak-5313984046",
+    "cit-schol-epigraphic-survey-karnak-vol3-1954"
+   ]
+  },
+  "summary": {
+   "en": "The great temple of Amun at Thebes, where Shoshenq I (biblical Shishak) carved a victory relief listing towns from a campaign in the land — a New Kingdom through Third Intermediate Period sanctuary, not a Judahite site."
+  },
+  "citations": [
+   "cit-schol-epigraphic-survey-karnak-vol3-1954",
+   "cit-schol-kitchen-third-intermediate-period-1996"
+  ]
+ },
+ {
+  "id": "site-ekron",
+  "ancientName": {
+   "en": "Ekron (Tel Miqne)"
+  },
+  "modernName": {
+   "en": "Tel Miqne"
+  },
+  "modernLocation": {
+   "en": "Shephelah of Judah, east of Ashdod, Israel — excavated tell identified as biblical Ekron"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 31.7785049,
+    "lon": 34.85021
+   },
+   "confidence": "high",
+   "reviewStatus": "self-reviewed",
+   "citations": [
+    "cit-osm-tel-miqne-278473183",
+    "cit-schol-gitin-dothan-naveh-ekron-iej-1997"
+   ]
+  },
+  "summary": {
+   "en": "A major Philistine city named in Samuel and Kings — the ark troubled Ashdod, Gath, and Ekron (1 Samuel 5–6), and later kings of Israel dealt with Ekron's ruler (2 Kings 1). Excavations at Tel Miqne recovered a seventh-century temple inscription naming the city and a king Achish."
+  },
+  "citations": [
+   "cit-schol-gitin-dothan-naveh-ekron-iej-1997",
+   "cit-ref-sacred-bridge"
+  ]
  }
 ]

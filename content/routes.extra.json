@@ -3428,6 +3428,32 @@
   ]
  },
  {
+  "id": "route-journey-hezekiah",
+  "journeyId": "journey-hezekiah",
+  "legs": [
+   [
+    [
+     34.84889,
+     31.56528
+    ],
+    [
+     35.2346,
+     31.77611
+    ]
+   ]
+  ],
+  "note": {
+   "en": "Schematic reconstructed-land line in biblical order from Lachish toward Jerusalem. It is not a surveyed campaign road."
+  },
+  "citations": [
+   "cit-scripture-2-kings-18-13-17",
+   "cit-ref-sacred-bridge"
+  ],
+  "legGrades": [
+   "reconstructed-land"
+  ]
+ },
+ {
   "id": "route-pr-hoffmeier-ballah-safsafa",
   "journeyId": "journey-exodus",
   "legs": [

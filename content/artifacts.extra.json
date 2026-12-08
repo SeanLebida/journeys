@@ -723,5 +723,311 @@
    "cit-wyatt-chariot-wheels",
    "cit-franz-not-lawz-2007"
   ]
+ },
+ {
+  "id": "artifact-ketef-hinnom-amulets",
+  "name": {
+   "en": "Ketef Hinnom silver amulets (KH1 and KH2)"
+  },
+  "siteId": "site-jerusalem",
+  "modernLocation": {
+   "en": "Ketef Hinnom, Jerusalem (Cave 24, Chamber 25); Israel Museum (silver plaques KH1 and KH2)"
+  },
+  "corroborates": {
+   "en": "Two rolled silver plaques from a late-monarchy tomb carry a shortened form of the priestly blessing parallel to Numbers 6:24-26 — the earliest known object inscribed with that biblical wording, centuries before the Dead Sea Scrolls. They attest the blessing as a copied text, not the autograph of the book of Numbers, and the pre-exilic date rests on the 2004 excavation edition (with minority dissent on chronology)."
+  },
+  "dateRange": {
+   "startYear": -650,
+   "endYear": -586,
+   "display": {
+    "en": "late monarchy / early exile (approx.)"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-barkay-ketef-hinnom-2004",
+   "cit-scripture-numbers-6-24-26"
+  ]
+ },
+ {
+  "id": "artifact-deir-alla-balaam-plaster",
+  "name": {
+   "en": "Deir 'Alla Balaam plaster texts"
+  },
+  "siteId": "site-deir-alla",
+  "modernLocation": {
+   "en": "Institutions holding plaster fragments from Tell Deir 'Alla (excavation editions)"
+  },
+  "corroborates": {
+   "en": "Wall plaster from Tell Deir 'Alla names Balaam son of Beor as a seer of the gods, in a story unlike Numbers 22-24. The name is the point of contact. The plaster does not confirm Balak, the talking donkey, or the oracles in Numbers."
+  },
+  "dateRange": {
+   "startYear": -800,
+   "endYear": -750,
+   "display": {
+    "en": "c. 800 BC"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-hoftijzer-deir-alla-1976",
+   "cit-scripture-numbers-22-24"
+  ]
+ },
+ {
+  "id": "artifact-belshazzar-nabonidus-cylinder",
+  "name": {
+   "en": "Nabonidus cylinder naming Belshazzar"
+  },
+  "siteId": "site-babylon",
+  "modernLocation": {
+   "en": "British Museum, London (foundation cylinder from Ur, BM 91125, and duplicates)"
+  },
+  "corroborates": {
+   "en": "A foundation cylinder from Ur names Belshazzar as Nabonidus's eldest son in a prayer to the moon god. That is the man Daniel 5 calls king. The cylinder does not record the feast, the writing on the wall, or his death that night. Daniel 5 calls Nebuchadnezzar his father. This clay names Nabonidus."
+  },
+  "dateRange": {
+   "startYear": -556,
+   "endYear": -539,
+   "display": {
+    "en": "556–539 BC"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-arch-nabonidus-cylinder-bm91125",
+   "cit-schol-beaulieu-reign-nabonidus-1989",
+   "cit-scripture-daniel-5"
+  ]
+ },
+ {
+  "id": "artifact-elephantine-papyri-yhw",
+  "name": {
+   "en": "Elephantine papyri — the YHW temple correspondence"
+  },
+  "siteId": "site-elephantine",
+  "modernLocation": {
+   "en": "Staatliche Museen zu Berlin, Ägyptisches Museum (Berlin P. 13495 and related Elephantine papyri)"
+  },
+  "corroborates": {
+   "en": "Aramaic papyri from fifth-century BC Elephantine document a Jewish community with a temple of YHW — contemporaneous with the Ezra-Nehemiah century but not a checklist of Ezra's reforms. Edition TAD A4.7 preserves a petition to rebuild the temple after its destruction; famous festival lines in other papyri depend on restorations scholars dispute."
+  },
+  "dateRange": {
+   "startYear": -407,
+   "endYear": -407,
+   "display": {
+    "en": "407 BC"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-arch-elephantine-tad-a4-7",
+   "cit-schol-porten-archives-elephantine"
+  ]
+ },
+ {
+  "id": "artifact-great-isaiah-scroll-1qisaa",
+  "name": {
+   "en": "Great Isaiah Scroll (1QIsaa)"
+  },
+  "siteId": "site-qumran",
+  "modernLocation": {
+   "en": "Shrine of the Book, Israel Museum, Jerusalem (found Qumran Cave 1, 1947)"
+  },
+  "corroborates": {
+   "en": "A nearly complete Hebrew Isaiah on seventeen parchment sheets from Cave 1, copied in the late second century BC on palaeographic grounds — evidence that the book of Isaiah circulated as a full scroll long before the medieval Masoretic codices, and generally close to that later text with thousands of documented variants. It is not a document from Isaiah's own lifetime."
+  },
+  "dateRange": {
+   "startYear": -125,
+   "endYear": -100,
+   "display": {
+    "en": "c. 125–100 BC (palaeography)"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-ulrich-flint-djd32-isaiah",
+   "cit-arch-israel-museum-1qisaa",
+   "cit-scripture-isaiah-1-1"
+  ]
+ },
+ {
+  "id": "artifact-serabit-proto-sinaitic",
+  "name": {
+   "en": "Serabit el-Khadim — mining temple and Proto-Sinaitic inscriptions"
+  },
+  "siteId": "site-serabit-el-khadim",
+  "modernLocation": {
+   "en": "On site at Serabit el-Khadim, South Sinai; inscriptions published in excavation corpora"
+  },
+  "corroborates": {
+   "en": "An Egyptian turquoise-mining sanctuary in western Sinai with early alphabetic graffiti linked to the Proto-Sinaitic script tradition — attested archaeology on the peninsula that does not identify an Israelite wilderness camp or endorse any Mount Sinai candidate."
+  },
+  "dateRange": {
+   "startYear": -1900,
+   "endYear": -1100,
+   "display": {
+    "en": "Middle–New Kingdom mining phases"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-exc-petrie-researches-sinai",
+   "cit-schol-gardiner-peet-cerny-sinai-inscriptions"
+  ]
+ },
+ {
+  "id": "artifact-shoshenq-bubastite-portal",
+  "name": {
+   "en": "Shoshenq I campaign relief (Bubastite portal, Karnak)"
+  },
+  "siteId": "site-karnak",
+  "modernLocation": {
+   "en": "Bubastite portal, Karnak temple, Luxor, Egypt (in situ)"
+  },
+  "corroborates": {
+   "en": "The relief names Pharaoh Shoshenq I, the Shishak of 1 Kings 14 and 2 Chronicles 12, and records his campaign through towns in the land. The town list is damaged, and a clear Jerusalem is not among the names that survive. Scripture says he took treasures from the temple and the palace. The carving confirms the king and the campaign."
+  },
+  "dateRange": {
+   "startYear": -925,
+   "endYear": -925,
+   "display": {
+    "en": "c. 925 BC (Shoshenq I's campaign)"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-epigraphic-survey-karnak-vol3-1954",
+   "cit-schol-kitchen-third-intermediate-period-1996",
+   "cit-scripture-1-kings-14-25-26",
+   "cit-scripture-2-chronicles-12-2-9"
+  ]
+ },
+ {
+  "id": "artifact-ekron-royal-dedication",
+  "name": {
+   "en": "Ekron royal dedication inscription (Tel Miqne)"
+  },
+  "siteId": "site-ekron",
+  "modernLocation": {
+   "en": "Found in the sanctuary at Tel Miqne; edition published from the excavation"
+  },
+  "corroborates": {
+   "en": "A seventh-century BC dedication from the temple names the city Ekron and a ruler Achish — the Philistine city of 1 Samuel 5 and 2 Kings 1. It fixes the site's name and a later king of that name. It does not confirm the ark narrative in 1 Samuel 5–6."
+  },
+  "dateRange": {
+   "startYear": -650,
+   "endYear": -600,
+   "display": {
+    "en": "7th c. BC (temple dedication)"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-gitin-dothan-naveh-ekron-iej-1997",
+   "cit-scripture-1-samuel-5-10",
+   "cit-scripture-2-kings-1-2"
+  ]
+ },
+ {
+  "id": "artifact-samaria-ivories",
+  "name": {
+   "en": "Ivory furnishings from Samaria"
+  },
+  "siteId": "site-samaria-city",
+  "modernLocation": {
+   "en": "Excavated in the palace quarter at Samaria (Sebastia); major pieces in the Israel Museum and other collections"
+  },
+  "corroborates": {
+   "en": "Carved ivory panels and furniture fragments from the Israelite palace quarter at Samaria — the setting of Ahab's ivory house in 1 Kings 22:39. The pieces are not inscribed with Ahab's name; they are the ivory from that palace context, not a signed royal label."
+  },
+  "dateRange": {
+   "startYear": -900,
+   "endYear": -750,
+   "display": {
+    "en": "Iron Age II (palace quarter)"
+   },
+   "approximate": true
+  },
+  "confidence": "medium",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-exc-crowfoot-early-ivories-samaria-1938",
+   "cit-scripture-1-kings-22-39"
+  ]
+ },
+ {
+  "id": "artifact-temple-warning-inscription",
+  "name": {
+   "en": "Temple Warning inscription (Soreg)"
+  },
+  "siteId": "site-jerusalem",
+  "modernLocation": {
+   "en": "Complete tablet: Istanbul Archaeology Museums (inv. 2196 T), found Jerusalem 1871. Fragment: Israel Museum (IAA 1936-989), found outside the Lions' Gate, 1936"
+  },
+  "corroborates": {
+   "en": "Greek stones from Herod's temple warn that a gentile who goes past the barrier around the sanctuary answers for his own death. That is the barrier Acts 21 says Paul was accused of crossing when he was charged with bringing a Greek into the temple. The text confirms the warning and the barrier. It does not narrate the arrest."
+  },
+  "dateRange": {
+   "startYear": -23,
+   "endYear": 70,
+   "display": {
+    "en": "Herodian temple, c. 23 BC–AD 70"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-bickerman-temple-warning-1947",
+   "cit-arch-imj-temple-warning-fragment",
+   "cit-arch-bm-temple-warning-cast-2196t",
+   "cit-wit-josephus-war-5-5-2",
+   "cit-scripture-acts-21-27-29"
+  ]
+ },
+ {
+  "id": "artifact-theodotos-synagogue-inscription",
+  "name": {
+   "en": "Theodotos synagogue inscription"
+  },
+  "siteId": "site-jerusalem",
+  "modernLocation": {
+   "en": "Found on the Ophel (City of David), Jerusalem, 1913; Rockefeller Archaeological Museum (IAA S 842 / CIJ II 1404)"
+  },
+  "corroborates": {
+   "en": "A first-century Greek dedication names Theodotos, a priest and synagogue ruler, who built a synagogue for reading the Law and teaching the commandments, with guest rooms and water installations — a Jerusalem synagogue of that kind in the gospel period. It is not Luke's named synagogue in Nazareth, and it is not the synagogue of the Freedmen in Acts 6:9."
+  },
+  "dateRange": {
+   "startYear": -50,
+   "endYear": 70,
+   "display": {
+    "en": "Herodian–early Roman (before AD 70)"
+   },
+   "approximate": true
+  },
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-schol-kloppenborg-theodotos-2000",
+   "cit-arch-google-arts-theodotos-inscription",
+   "cit-scripture-luke-4-16-17"
+  ]
  }
 ]

@@ -10334,5 +10334,340 @@
   },
   "url": "https://www.openstreetmap.org/node/1237951657",
   "kind": "gazetteer"
+ },
+ {
+  "id": "cit-scripture-2-kings-20-20",
+  "source": {
+   "en": "Holy Scripture: 2 Kings 20:20"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-isaiah-36-1-2",
+  "source": {
+   "en": "Holy Scripture: Isaiah 36:1-2"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-numbers-6-24-26",
+  "source": {
+   "en": "Holy Scripture: Numbers 6:24-26"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-numbers-22-24",
+  "source": {
+   "en": "Holy Scripture: Numbers 22-24"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-daniel-5",
+  "source": {
+   "en": "Holy Scripture: Daniel 5"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-schol-barkay-ketef-hinnom-2004",
+  "source": {
+   "en": "Gabriel Barkay, Andrew G. Vaughn, Marilyn J. Lundberg, and Bruce Zuckerman, 'The Amulets from Ketef Hinnom: A New Edition and Evaluation', Bulletin of the American Schools of Oriental Research 334 (2004) 41-71"
+  },
+  "url": "https://doi.org/10.2307/4150033",
+  "kind": "secondary-scholarly",
+  "note": {
+   "en": "Peer-reviewed edition of the silver plaques KH1 and KH2 from Cave 24, Chamber 25."
+  }
+ },
+ {
+  "id": "cit-schol-hoftijzer-deir-alla-1976",
+  "source": {
+   "en": "Jacob Hoftijzer and Gerrit van der Kooij, 'Aramaic Texts from Deir 'Alla' (Documenta et Monumenta Orientis Antiqui 19; Brill, 1976)"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-schol-beaulieu-reign-nabonidus-1989",
+  "source": {
+   "en": "Paul-Alain Beaulieu, 'The Reign of Nabonidus, King of Babylon 556-539 B.C.' (Yale University Press, 1989)"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-arch-nabonidus-cylinder-bm91125",
+  "source": {
+   "en": "British Museum, foundation cylinder of Nabonidus from Ur (museum no. 91125; K.1689) — prayer naming Belshazzar son of Nabonidus"
+  },
+  "url": "https://www.britishmuseum.org/collection/object/W_K-1689",
+  "kind": "archaeological",
+  "note": {
+   "en": "Cylinder and duplicates edited in Henry C. Rawlinson and Edwin Norris, 'Cuneiform Inscriptions of Western Asia' I (1861), pl. 68 no. 1."
+  }
+ },
+ {
+  "id": "cit-schol-porten-archives-elephantine",
+  "source": {
+   "en": "Bezalel Porten, 'Archives from Elephantine: The Life of an Ancient Jewish Military Colony' (University of California Press, 1968)"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-arch-elephantine-tad-a4-7",
+  "source": {
+   "en": "Elephantine papyrus TAD A4.7 (Berlin P. 13495), edition by Bezalel Porten and Ada Yardeni"
+  },
+  "url": "https://deaps.osu.edu/text_objects/12278",
+  "kind": "archaeological",
+  "note": {
+   "en": "Draft petition of 407 BCE for rebuilding the temple of YHW after its destruction."
+  }
+ },
+ {
+  "id": "cit-schol-ulrich-flint-djd32-isaiah",
+  "source": {
+   "en": "Eugene Ulrich and Peter W. Flint, 'Qumran Cave 1, II: The Isaiah Scrolls' (Discoveries in the Judaean Desert 32; Oxford: Clarendon Press, 2010)"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-arch-israel-museum-1qisaa",
+  "source": {
+   "en": "Israel Museum, Shrine of the Book — Great Isaiah Scroll (1QIsaa) from Qumran Cave 1"
+  },
+  "url": "https://www.imj.org.il/en/wings/shrine-book/dead-sea-scrolls",
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-exc-petrie-researches-sinai",
+  "source": {
+   "en": "W. M. Flinders Petrie, 'Researches in Sinai' (Egypt Exploration Fund, 1906)"
+  },
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-schol-gardiner-peet-cerny-sinai-inscriptions",
+  "source": {
+   "en": "Alan H. Gardiner, T. E. Peet, and Jaroslav Cerny, 'The Inscriptions of Sinai' (Egypt Exploration Society, 2 vols., 1952-1955)"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-exc-qumran-de-vaulx",
+  "source": {
+   "en": "Roland de Vaux, 'Archaeology and the Dead Sea Scrolls' (Oxford University Press, 1973) — excavation of Khirbet Qumran"
+  },
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-osm-tell-deir-alla-1193921629",
+  "source": {
+   "en": "OpenStreetMap node 1193921629 (Tell Deir 'Alla)"
+  },
+  "url": "https://www.openstreetmap.org/node/1193921629",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-osm-elephantine-5772018",
+  "source": {
+   "en": "OpenStreetMap way 5772018 (Elephantine Island)"
+  },
+  "url": "https://www.openstreetmap.org/way/5772018",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-osm-qumran-611895589",
+  "source": {
+   "en": "OpenStreetMap way 611895589 (Khirbet Qumran)"
+  },
+  "url": "https://www.openstreetmap.org/way/611895589",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-osm-serabit-el-khadim-5557995940",
+  "source": {
+   "en": "OpenStreetMap node 5557995940 (Serabit el-Khadim)"
+  },
+  "url": "https://www.openstreetmap.org/node/5557995940",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-scripture-1-kings-14-25-26",
+  "source": {
+   "en": "Holy Scripture: 1 Kings 14:25-26"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-2-chronicles-12-2-9",
+  "source": {
+   "en": "Holy Scripture: 2 Chronicles 12:2-9"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-1-samuel-5-10",
+  "source": {
+   "en": "Holy Scripture: 1 Samuel 5:10"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-2-kings-1-2",
+  "source": {
+   "en": "Holy Scripture: 2 Kings 1:2"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-1-kings-22-39",
+  "source": {
+   "en": "Holy Scripture: 1 Kings 22:39"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-acts-21-27-29",
+  "source": {
+   "en": "Holy Scripture: Acts 21:27-29"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-luke-4-16-17",
+  "source": {
+   "en": "Holy Scripture: Luke 4:16-17"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-schol-epigraphic-survey-karnak-vol3-1954",
+  "source": {
+   "en": "Epigraphic Survey, 'Reliefs and Inscriptions at Karnak, Volume 3: The Bubastite Portal' (Oriental Institute Publications 74; University of Chicago Press, 1954)"
+  },
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-schol-kitchen-third-intermediate-period-1996",
+  "source": {
+   "en": "Kenneth A. Kitchen, 'The Third Intermediate Period in Egypt (1100-650 BC)', 3rd ed. (Warminster: Aris & Phillips, 1996)"
+  },
+  "kind": "secondary-scholarly",
+  "note": {
+   "en": "Standard treatment linking biblical Shishak to Shoshenq I and the Karnak campaign relief."
+  }
+ },
+ {
+  "id": "cit-schol-gitin-dothan-naveh-ekron-iej-1997",
+  "source": {
+   "en": "Seymour Gitin, Trude Dothan, and Joseph Naveh, 'A Royal Dedicatory Inscription from Ekron', Israel Exploration Journal 47.1/2 (1997): 1-16"
+  },
+  "url": "https://www.jstor.org/stable/1350279",
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-exc-crowfoot-early-ivories-samaria-1938",
+  "source": {
+   "en": "J. W. Crowfoot and G. M. Crowfoot, 'Early Ivories from Samaria' (Samaria-Sebaste: Reports of the Work of the Joint Expedition in 1931-1933, vol. 2 [Object Plates]; Palestine Exploration Fund, 1938)"
+  },
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-schol-bickerman-temple-warning-1947",
+  "source": {
+   "en": "Elias Bickerman, 'The Warning Inscriptions of Herod's Temple', Jewish Quarterly Review 37 (1947): 387-405"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-arch-imj-temple-warning-fragment",
+  "source": {
+   "en": "Israel Museum, Jerusalem — fragmentary Greek Temple Warning inscription (IAA 1936-989), found outside the Lions' Gate, 1936"
+  },
+  "url": "https://museums.gov.il/en/items/Pages/ItemCard.aspx?IdItem=ICMS_IMJ_191538",
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-arch-bm-temple-warning-cast-2196t",
+  "source": {
+   "en": "British Museum, cast of the complete Temple Warning inscription (original Istanbul Archaeology Museums inv. 2196 T, discovered Jerusalem 1871)"
+  },
+  "url": "https://www.britishmuseum.org/collection/object/W_C-328",
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-wit-josephus-war-5-5-2",
+  "source": {
+   "en": "Josephus, 'The Jewish War' 5.5.2; Loeb Classical Library, trans. H. St. J. Thackeray"
+  },
+  "kind": "primary-ancient"
+ },
+ {
+  "id": "cit-schol-kloppenborg-theodotos-2000",
+  "source": {
+   "en": "John S. Kloppenborg, 'Dating Theodotos (CIJ II 1404)', Journal of Jewish Studies 51.2 (2000): 243-280"
+  },
+  "kind": "secondary-scholarly"
+ },
+ {
+  "id": "cit-arch-google-arts-theodotos-inscription",
+  "source": {
+   "en": "Google Arts & Culture / Israel Museum — Greek dedicatory inscription from the synagogue of Theodotos (CIJ II 1404; Rockefeller Museum S 842)"
+  },
+  "url": "https://artsandculture.google.com/asset/greek-dedicatory-inscription-from-the-synagogue-of-theodotus/pQFOJqa5mPHa_w",
+  "kind": "archaeological"
+ },
+ {
+  "id": "cit-osm-karnak-5313984046",
+  "source": {
+   "en": "OpenStreetMap node 5313984046 (Karnak Temple Complex)"
+  },
+  "url": "https://www.openstreetmap.org/node/5313984046",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-osm-tel-miqne-278473183",
+  "source": {
+   "en": "OpenStreetMap node 278473183 (Tel Miqne / Ekron)"
+  },
+  "url": "https://www.openstreetmap.org/node/278473183",
+  "kind": "gazetteer"
  }
 ]
