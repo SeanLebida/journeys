@@ -225,13 +225,20 @@ describe('Exodus crossing and Sinai cards', () => {
     }
   });
 
-  it('keeps the Nuweiba wheel and remains cards off the candidate body and out of artifacts', () => {
+  it('keeps Nuweiba wheel and remains off the candidate body; artifacts exist as disputed claims', () => {
     const nuweiba = crossing.candidates!.find((c) => c.id === 'cand-crossing-nuweiba')!;
     expect(nuweiba.body!.en).toContain('claims about chariot parts, are treated in a separate card');
     expect(nuweiba.body!.en).not.toMatch(/coral-covered/i);
     expect(nuweiba.body!.en).not.toMatch(/human remains/i);
-    const artifacts = merge('artifacts') as { id: string }[];
-    expect(artifacts.some((a) => /wheel|remains|nuweiba/i.test(a.id))).toBe(false);
+    const artifacts = merge('artifacts') as { id: string; claimStatus?: string; confidence?: string; reviewStatus?: string }[];
+    const wheel = artifacts.find((a) => a.id === 'artifact-nuweiba-chariot-wheels-claim');
+    const remains = artifacts.find((a) => a.id === 'artifact-nuweiba-human-remains-claim');
+    expect(wheel?.claimStatus).toBe('claimed-not-confirmed');
+    expect(remains?.claimStatus).toBe('claimed-not-confirmed');
+    expect(wheel?.confidence).toBe('disputed');
+    expect(remains?.confidence).toBe('disputed');
+    expect(wheel?.reviewStatus).not.toBe('scholar-approved');
+    expect(remains?.reviewStatus).not.toBe('scholar-approved');
   });
 
   it('does not mark any proposed route as leading', () => {

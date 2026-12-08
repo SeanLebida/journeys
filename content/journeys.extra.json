@@ -82,7 +82,7 @@
    "approximate": true
   },
   "summary": {
-   "en": "Israel's journey from Egypt to the edge of Canaan: from Rameses in Goshen to Mount Sinai, Kadesh-barnea, Mount Nebo, and the Jordan crossing near Jericho. Both the date and the route are debated; the itinerary follows the biblical text."
+   "en": "Israel's journey from Egypt to the edge of Canaan: from Rameses in Goshen to Mount Sinai, Kadesh-barnea, Mount Nebo, and the Jordan crossing near Jericho. Both the date and the route are debated; the itinerary follows the biblical text. The sea crossing is its own stop on a northern Gulf of Suez working line only; it does not settle which sea Israel crossed."
   },
   "chronologyNotes": {
    "en": "Scholars divide between an 'early' Exodus (c. 1446 BC, from 1 Kings 6:1) and a 'late' Exodus (c. 1260 BC, Ramesside); the wilderness itinerary cannot be securely mapped."
@@ -90,10 +90,12 @@
   "color": "#8f3a20",
   "stops": [
    "journey-exodus-0",
+   "journey-exodus-6",
    "journey-exodus-1",
    "journey-exodus-2",
    "journey-exodus-3",
-   "journey-exodus-4"
+   "journey-exodus-4",
+   "journey-exodus-5"
   ],
   "citations": [
    "cit-ot-exodus",

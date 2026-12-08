@@ -2,6 +2,17 @@
 
 All notable changes to Journeys are documented in this file.
 
+## [0.3.31] - 2026-12-08
+
+### Store notes
+
+The Exodus now stops at the sea crossing. The line crosses the northern Gulf of Suez, and the other proposed crossings stay on the map with their width, depth, and slope. Rephidim, where Moses struck the rock, is its own stop. Reports of chariot parts and remains are marked unconfirmed.
+
+### Details
+
+- Exodus journey ends on Yam Suph with a working Red Sea trace across the northern Gulf of Suez; alternate crossing pins keep ETOPO 2022 width, depth, and slope on site cards.
+- Rephidim stop, route extras, chariot and Nuweiba artifact claims labeled unconfirmed; `scripts/compute-red-sea-transects.mjs` and research notes under `docs/research/`.
+
 ## [0.3.30] - 2026-11-13
 
 ### Store notes

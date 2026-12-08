@@ -69,7 +69,12 @@ describe('Whose map? routes', () => {
   });
 
   it('only marks the two compared sites as having no working dot', () => {
-    expect([...compareSiteIds(bundle)].sort()).toEqual(['site-mount-sinai', 'site-red-sea-crossing']);
+    expect([...compareSiteIds(bundle)].sort()).toEqual([
+      'site-al-bad-saudi-split-rock-claim',
+      'site-mount-sinai',
+      'site-red-sea-crossing',
+      'site-rephidim-wadi-feiran',
+    ]);
   });
 
 });

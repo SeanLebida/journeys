@@ -418,18 +418,18 @@
   },
   "coordinates": {
    "value": {
-    "lat": 30.33275,
-    "lon": 32.37461
+    "lat": 29.92,
+    "lon": 32.55
    },
    "confidence": "disputed",
    "reviewStatus": "draft",
    "citations": [
-    "cit-geonames-351834",
+    "cit-etopo-2022",
     "cit-byers-exodus-crossing-2006",
     "cit-ref-kitchen"
    ],
    "disputes": {
-    "en": "What was found. No one has found a signed monument that says \"this is the crossing.\" What we have are the place names in Exodus, the way the same Hebrew name is used later for the Gulf of Aqaba, Egyptian names for reedy lakes on Egypt's eastern border, and several carefully argued maps.\n\nWhat it might mean. If the name means a reedy lake on the border, the crossing may have been close to Egypt, in the Ballah or Bitter Lakes region, and Mount Sinai would then lie in the Sinai Peninsula. If the name here is the same sea Solomon later used at Elath, the crossing may have been in the Gulf of Aqaba, and Mount Sinai would then lie farther east, in Midian. Both of those readings come from people who are trying to follow the text, not to erase it.\n\nWhat's still uncertain. The exact body of water. The app shows the main proposals on the map and does not pretend to have settled them.\n\nHow did the water part? Exodus 14:21 says the Lord drove the sea back with a strong east wind all night. The Bible presents this as God's miracle. Some scientists have also built computer models of how a strong, steady wind can push back shallow water. One well-known study (Drews and Han, 2010) modeled an ancient lagoon near Tanis, in the northeastern Nile Delta. That is one way of picturing it, not the leading view here, and it does not prove where the crossing was. God is not limited to what a model can show.\n\nSources. Exodus 14-15; 1 Kings 9:26; Hoffmeier, Ancient Israel in Sinai (2005) and Tyndale Bulletin (2022); Kitchen, On the Reliability of the Old Testament (2003); Byers, Bible and Spade (2006); Fritz, The Lost Sea of the Exodus (2016); Franz, ABR (2000, 2007); Drews and Han, \"Dynamics of Wind Setdown at Suez and the Eastern Nile Delta,\" PLoS ONE (2010)."
+    "en": "What was found. No one has found a signed monument that says \"this is the crossing.\" What we have are the place names in Exodus, the way the same Hebrew name is used later for the Gulf of Aqaba, Egyptian names for reedy lakes on Egypt's eastern border, and several carefully argued maps.\n\nWhat it might mean. If the name means a reedy lake on the border, the crossing may have been close to Egypt, in the Ballah or Bitter Lakes region, and Mount Sinai would then lie in the Sinai Peninsula. If the name here is the same sea Solomon later used at Elath, the crossing may have been in the Gulf of Aqaba, and Mount Sinai would then lie farther east, in Midian. Both of those readings come from people who are trying to follow the text, not to erase it.\n\nWhat's still uncertain. The exact body of water. The app shows the main proposals on the map and does not pretend to have settled them.\n\nHow did the water part? Exodus 14:21 says the Lord drove the sea back with a strong east wind all night. The Bible presents this as God's miracle. Some scientists have also built computer models of how a strong, steady wind can push back shallow water. One well-known study (Drews and Han, 2010) modeled an ancient lagoon near Tanis, in the northeastern Nile Delta. That is one way of picturing it, not the leading view here, and it does not prove where the crossing was. God is not limited to what a model can show.\n\nSources. Exodus 14-15; 1 Kings 9:26; Hoffmeier, Ancient Israel in Sinai (2005) and Tyndale Bulletin (2022); Kitchen, On the Reliability of the Old Testament (2003); Byers, Bible and Spade (2006); Fritz, The Lost Sea of the Exodus (2016); Franz, ABR (2000, 2007); Drews and Han, \"Dynamics of Wind Setdown at Suez and the Eastern Nile Delta,\" PLoS ONE (2010).\n\nThe Exodus journey pauses on the northern Gulf of Suez working line at this pin. The rival crossing pins below are proposals only; the pause does not decide which sea Israel crossed."
    }
   },
   "summary": {
@@ -443,7 +443,8 @@
    "cit-hoffmeier-tynbul-2022",
    "cit-fritz-lost-sea-2016",
    "cit-franz-not-lawz-2007",
-   "cit-drews-han-2010"
+   "cit-drews-han-2010",
+   "cit-etopo-2022"
   ],
   "candidates": [
    {
@@ -486,7 +487,7 @@
     "pinPrecision": "region",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Some Bible-believing Egyptologists think Israel crossed a large reedy lake that once lay on Egypt's eastern border, in a place now called the Ballah Lakes.\n\nWhat was found. Egyptian texts speak of p3 twfy, a papyrus marsh in this frontier. The Hebrew word suph is likely related to that Egyptian word for reed. Digs and soil studies in North Sinai show that a real lake, fed by a branch of the Nile, once lay here, with forts nearby. No one has found the crossing itself.\n\nWhat it might mean. This would put the miracle close to Egypt, after Israel turned back as Exodus 14 says, and it would keep the next long walk inside the Sinai Peninsula.\n\nWhat's still uncertain. Whether this lake is the Yam Suph of Exodus 14, or only one reedy body of water in a region that had several.\n\nSources. Hoffmeier 2005 and 2022; Byers 2006; Wood 2008 (he uses this crossing, then a different mountain)."
+     "en": "In short. Some Bible-believing Egyptologists think Israel crossed a large reedy lake that once lay on Egypt's eastern border, in a place now called the Ballah Lakes.\n\nWhat was found. Egyptian texts speak of p3 twfy, a papyrus marsh in this frontier. The Hebrew word suph is likely related to that Egyptian word for reed. Digs and soil studies in North Sinai show that a real lake, fed by a branch of the Nile, once lay here, with forts nearby. No one has found the crossing itself.\n\nWhat it might mean. This would put the miracle close to Egypt, after Israel turned back as Exodus 14 says, and it would keep the next long walk inside the Sinai Peninsula.\n\nWhat's still uncertain. Whether this lake is the Yam Suph of Exodus 14, or only one reedy body of water in a region that had several.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): the nearest isthmus water on this transect is about 1.6 km across and about 2.3 m deep. The steepest step is about 0.3 percent, walkable for people, flocks, and carts if the bed were bare. These are shallow lakes, not the open Red Sea. A cell is about 1.8 km, so a narrow bank can disappear into one step. This is not evidence the water parted.\n\nSources. Hoffmeier 2005 and 2022; Byers 2006; Wood 2008 (he uses this crossing, then a different mountain)."
     }
    },
    {
@@ -525,7 +526,7 @@
     "groupId": "group-crossing-isthmus-lakes",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
+     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 9.6 km shore to shore. The deepest cell is about 74 m. The steepest step, at the west edge, is about 4.4 percent, so the slope itself is walkable for people, flocks, and carts if the bed were bare. That depth is below the 50 m line of the shallow wind studies already cited. The modern lake was enlarged for the Suez Canal, and a 1.8 km cell can exaggerate a narrow channel. This is not the open Red Sea, and it is not evidence the water parted.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
     }
    },
    {
@@ -547,7 +548,7 @@
     "groupId": "group-crossing-isthmus-lakes",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
+     "en": "In short. Other careful writers place the crossing in the \"bitter lakes\" basin in the same strip of land between Egypt and Sinai, a little south of the Ballah system, near today's Great Bitter Lake or Lake Timsah.\n\nWhat was found. A long salt basin on the land bridge between Egypt and Sinai, already known to the Egyptians. The wide water you see there now was reshaped when the Suez Canal was opened in 1869, so the modern lake is not a photograph of the ancient shore.\n\nWhat it might mean. Like the Ballah proposal, this keeps Israel close to Egypt at the sea and usually pairs with a Sinai in the peninsula (for Har-El, a nearby mountain called Sin Bishar; for Kitchen, the southern mountains).\n\nWhat's still uncertain. Exactly which basin held water in Moses' day, and how deep it was.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 1.6 km across and about 2.5 m deep. The steepest step is about 0.5 percent, walkable for people, flocks, and carts if the bed were bare. This is a shallow isthmus lake, not the open Red Sea. A cell is about 1.8 km. This is not evidence the water parted.\n\nSources. Kitchen 2003; Har-El 1983, as discussed by Franz 2000; GeoNames for the modern pins; histories of the canal-era lake."
     }
    },
    {
@@ -568,7 +569,7 @@
     "pinPrecision": "region",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Because later Bibles say \"Red Sea,\" many older maps put the crossing at the top of the Gulf of Suez.\n\nWhat was found. A real gulf. The older maps. Recent work on the Exodus place names has not given this shore strong support.\n\nWhat it might mean. It would still keep Sinai in the southern peninsula, along the old pilgrim road down the west coast to St Catherine's.\n\nWhat's still uncertain. Whether this was ever more than a later reading of the words \"Red Sea.\"\n\nSources. Byers 2006; the app's own current Exodus route note."
+     "en": "In short. Because later Bibles say \"Red Sea,\" many older maps put the crossing at the top of the Gulf of Suez.\n\nWhat was found. A real gulf. The older maps. Recent work on the Exodus place names has not given this shore strong support.\n\nWhat it might mean. It would still keep Sinai in the southern peninsula, along the old pilgrim road down the west coast to St Catherine's.\n\nWhat's still uncertain. Whether this was ever more than a later reading of the words \"Red Sea.\"\n\nSeafloor profile (ETOPO 2022, 60 arc-second): an east-west line at 29.875 N is about 11.2 km of open water and about 27 m deep. The steepest step is about 0.9 percent. If that seabed were bare, people, flocks, and carts could walk it. This depth sits in the range the shallow wind studies discuss. A cell is about 1.8 km, so a cliff narrower than that would not show. This profiles the gulf. It does not decide that Israel crossed here.\n\nSources. Byers 2006; the app's own current Exodus route note."
     }
    },
    {
@@ -613,7 +614,7 @@
     "pinPrecision": "region",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Some explorers and a geographer who believe the Exodus was real argue that Israel crossed the Gulf of Aqaba at the beach of Nuweiba, on a long underwater slope, and then entered Midian.\n\nWhat was found. A wide beach and a seafloor that goes down about 850 meters (nearly 2,800 feet) before it rises toward Saudi Arabia. That is not a shallow land bridge. Pictures of coral shapes, and claims about chariot parts, are treated in a separate card.\n\nWhat it might mean. If this is the right sea, Mount Sinai would lie east of the gulf, and the walk from the Nile would have been much longer than the lake-crossing maps allow.\n\nWhat's still uncertain. Whether the Bible's Yam Suph in Exodus 14 is this deep gulf or the reedy lakes near Egypt. Christian researchers who believe the crossing happened are on both sides of that question.\n\nSources. Fritz 2016; Wyatt Archaeological Research (as a claim); Franz 2007 (critique, including the depth and the travel time)."
+     "en": "In short. Some explorers and a geographer who believe the Exodus was real argue that Israel crossed the Gulf of Aqaba at the beach of Nuweiba, on a long underwater slope, and then entered Midian.\n\nWhat was found. A wide beach and a seafloor that goes down about 850 meters (nearly 2,800 feet) before it rises toward Saudi Arabia. That is not a shallow land bridge. Pictures of coral shapes, and claims about chariot parts, are treated in a separate card.\n\nWhat it might mean. If this is the right sea, Mount Sinai would lie east of the gulf, and the walk from the Nile would have been much longer than the lake-crossing maps allow.\n\nWhat's still uncertain. Whether the Bible's Yam Suph in Exodus 14 is this deep gulf or the reedy lakes near Egypt. Christian researchers who believe the crossing happened are on both sides of that question.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): about 14.6 km shore to shore and about 828 m deep. On the Sinai side the bed drops at about 7 to 12 percent (people and flocks; carts struggle), then flattens near the floor. On the Arabian side one 1.6 km cell rises about 440 m, about 27 percent, and the next cell about 17 percent. That is steeper than a road for a company with flocks and carts. The cell can hide a cliff. This depth is far outside the shallow wind studies. A bare seabed this deep would be a walls-of-water crossing, not a drained marsh. This is not evidence the water parted.\n\nSources. Fritz 2016; Wyatt Archaeological Research (as a claim); Franz 2007 (critique, including the depth and the travel time)."
     }
    },
    {
@@ -654,7 +655,7 @@
     "pinPrecision": "region",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. A second Gulf of Aqaba proposal puts the crossing at the Strait of Tiran, at the mouth of the gulf, and then still looks for Sinai at Jebel al-Lawz.\n\nWhat was found. A real strait between Sinai and Tiran Island. No published excavation has produced Exodus remains there.\n\nWhat it might mean. Like Nuweiba, this is a \"sea in the east, mountain in Midian\" map, but it uses a different crossing point.\n\nWhat's still uncertain. The same big question as Nuweiba: whether Exodus 14 is about this gulf at all.\n\nSources. Franz 2007, describing the Irwin, Cornuke, and Williams group; Blum 1998 as a popular account of that search."
+     "en": "In short. A second Gulf of Aqaba proposal puts the crossing at the Strait of Tiran, at the mouth of the gulf, and then still looks for Sinai at Jebel al-Lawz.\n\nWhat was found. A real strait between Sinai and Tiran Island. No published excavation has produced Exodus remains there.\n\nWhat it might mean. Like Nuweiba, this is a \"sea in the east, mountain in Midian\" map, but it uses a different crossing point.\n\nWhat's still uncertain. The same big question as Nuweiba: whether Exodus 14 is about this gulf at all.\n\nSeafloor profile (ETOPO 2022, 60 arc-second): a straight line through the pin crosses about 18 km of deep water, down to about 972 m. That line is the trough, not the island crossing. At 28.008 N the western channel, from the Sinai shore to Tiran Island, is about 6.6 km and about 335 m deep, with steps of about 8 to 13 percent. East of the island the same latitude stays shallower than 50 m for about 20 km, with slopes under 2 percent. The grid cannot see reef channels. This is not evidence the water parted.\n\nSources. Franz 2007, describing the Irwin, Cornuke, and Williams group; Blum 1998 as a popular account of that search."
     }
    },
    {
@@ -685,7 +686,7 @@
     "pinPrecision": "region",
     "claimStatus": "identification-disputed",
     "body": {
-     "en": "In short. Colin Humphreys, a Christian scientist, argued that Israel crossed near the north end of the Gulf of Aqaba, where reeds still grow at freshwater springs, and then walked south into Midian.\n\nWhat was found. A real gulf head between modern Eilat and Aqaba, with springs and reeds reported there. No excavated crossing lane.\n\nWhat it might mean. This pairing is meant to go with a volcanic mountain farther south in Arabia, Hala-'l Badr, not with Jebel al-Lawz.\n\nWhat's still uncertain. Whether the crossing was here, and whether Sinai was a volcano (many conservative readers treat the fire on the mountain as God's own appearing, not as an eruption).\n\nSources. Humphreys 2003; Turpin 2022 (summary and critique); Fritz's essay on the volcano theory."
+     "en": "In short. Colin Humphreys, a Christian scientist, argued that Israel crossed near the north end of the Gulf of Aqaba, where reeds still grow at freshwater springs, and then walked south into Midian.\n\nWhat was found. A real gulf head between modern Eilat and Aqaba, with springs and reeds reported there. No excavated crossing lane.\n\nWhat it might mean. This pairing is meant to go with a volcanic mountain farther south in Arabia, Hala-'l Badr, not with Jebel al-Lawz.\n\nWhat's still uncertain. Whether the crossing was here, and whether Sinai was a volcano (many conservative readers treat the fire on the mountain as God's own appearing, not as an eruption).\n\nSeafloor profile (ETOPO 2022, 60 arc-second): measured across the width at the tip, near 29.55 N, the water is about 4.8 km shore to shore and about 35 m deep, with shore steps of about 5 to 7 percent. If that bed were bare, people, flocks, and carts could walk it. About 3 km south the same grid is already about 230 m deep, and near 29.50 N about 440 m, with side slopes past 25 percent. The gentle tip is only the last few kilometers of the gulf. A cell is about 1.8 km. The long 24 km axis of the gulf is not the crossing distance. This is not evidence the water parted.\n\nSources. Humphreys 2003; Turpin 2022 (summary and critique); Fritz's essay on the volcano theory."
     }
    }
   ]
@@ -1083,6 +1084,109 @@
   ]
  },
  {
+  "id": "site-rephidim-wadi-feiran",
+  "ancientName": {
+   "en": "Rephidim"
+  },
+  "modernName": {
+   "en": "Wadi Feiran region"
+  },
+  "modernLocation": {
+   "en": "Wadi Feiran oasis, southern Sinai Peninsula, Egypt"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 28.7777571,
+    "lon": 33.5224254
+   },
+   "confidence": "disputed",
+   "reviewStatus": "draft",
+   "citations": [
+    "cit-osm-wadi-feiran-540272916",
+    "cit-scripture-exodus-17-1-7"
+   ],
+   "disputes": {
+    "en": "Rephidim is named in Exodus 17:1-7 for the first striking of the rock and the battle with Amalek. Traditional maps place the region in Wadi Feiran; the exact boulder is not located. This pin is the OpenStreetMap centroid of the wadi, not a rock. A photographed split-rock near al-Bad in northwest Saudi Arabia is claimed in popular media; it has a separate atlas pin and is not this wadi, and the boulder is not located here."
+   }
+  },
+  "summary": {
+   "en": "Wilderness station where Israel fought Amalek and Moses struck the rock for water in Exodus 17:1-7, before Sinai. Rephidim is not Meribah at Kadesh in Numbers 20. The traditional region is Wadi Feiran; the boulder is disputed and not pinned."
+  },
+  "citations": [
+   "cit-scripture-exodus-17-1-7",
+   "cit-osm-wadi-feiran-540272916",
+   "cit-ot-exodus"
+  ],
+  "candidates": [
+   {
+    "id": "cand-rephidim-wadi-feiran",
+    "label": {
+     "en": "Wadi Feiran region (traditional)"
+    },
+    "lat": 28.7777571,
+    "lon": 33.5224254,
+    "confidence": "disputed",
+    "citations": [
+     "cit-osm-wadi-feiran-540272916",
+     "cit-scripture-exodus-17-1-7"
+    ],
+    "pinPrecision": "region",
+    "claimStatus": "identification-disputed"
+   }
+  ]
+ },
+ {
+  "id": "site-al-bad-saudi-split-rock-claim",
+  "ancientName": {
+   "en": "Split-rock claim (al-Bad region)"
+  },
+  "modernName": {
+   "en": "al-Bad (Al Bada')"
+  },
+  "modernLocation": {
+   "en": "al-Bad town, Tabuk Province, Saudi Arabia"
+  },
+  "coordinates": {
+   "value": {
+    "lat": 28.4841608,
+    "lon": 35.0141103
+   },
+   "confidence": "disputed",
+   "reviewStatus": "draft",
+   "citations": [
+    "cit-osm-al-bad-1237951657",
+    "cit-franz-not-lawz-2007"
+   ],
+   "disputes": {
+    "en": "Popular videos and tours identify a split rock near this town with Exodus 17. This pin is the OpenStreetMap node for the town of al-Bad, not the photographed boulder. Gordon Franz and others dispute the identification. Numbers 20 names a second strike at Kadesh, not here."
+   }
+  },
+  "summary": {
+   "en": "A modern Saudi Arabian claim ties a photographed split rock near al-Bad to Moses striking the rock in Exodus 17. Scholarly reviewers treat it as disputed; the app pins the town only because no gazetteer entry locates the boulder."
+  },
+  "citations": [
+   "cit-franz-not-lawz-2007",
+   "cit-osm-al-bad-1237951657"
+  ],
+  "candidates": [
+   {
+    "id": "cand-al-bad-town-split-rock-claim",
+    "label": {
+     "en": "al-Bad town (split-rock claim vicinity)"
+    },
+    "lat": 28.4841608,
+    "lon": 35.0141103,
+    "confidence": "disputed",
+    "citations": [
+     "cit-osm-al-bad-1237951657",
+     "cit-franz-not-lawz-2007"
+    ],
+    "pinPrecision": "town",
+    "claimStatus": "identification-disputed"
+   }
+  ]
+ },
+ {
   "id": "site-kadesh-barnea",
   "ancientName": {
    "en": "Kadesh-barnea"
@@ -1102,11 +1206,15 @@
    "reviewStatus": "self-reviewed",
    "citations": [
     "cit-ot-kadesh-barnea",
-    "cit-ref-sacred-bridge"
-   ]
+    "cit-ref-sacred-bridge",
+    "cit-scripture-numbers-20-1"
+   ],
+   "disputes": {
+    "en": "Kadesh-Barnea is disputed among Tell el-Qudeirat, Ain Qedeis, and other proposals. Numbers 20:1-13 names Meribah at Kadesh for the second water-from-the-rock event, distinct from the first strike at Rephidim in Exodus 17 (see site-rephidim-wadi-feiran). This pin does not mark Rephidim."
+   }
   },
   "summary": {
-   "en": "The wilderness base from which Israel sent spies into Canaan and where they lingered many years (Numbers 13; 20). Widely, though not universally, identified with the spring at Tell el-Qudeirat."
+   "en": "The wilderness base from which Israel sent spies into Canaan and where they lingered many years (Numbers 13; 20). Numbers 20:1-13 places Meribah and the second striking of the rock at Kadesh, distinct from the first strike at Rephidim in Exodus 17. Widely, though not universally, identified with the spring at Tell el-Qudeirat."
   },
   "citations": [
    "cit-ot-kadesh-barnea",
@@ -1421,8 +1529,8 @@
     "label": {
      "en": "Broader lower Mesopotamia (plain of Shinar)"
     },
-    "lat": 32.0,
-    "lon": 45.0,
+    "lat": 32,
+    "lon": 45,
     "confidence": "medium",
     "citations": [
      "cit-flood-narrative",
