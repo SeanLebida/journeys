@@ -6407,6 +6407,36 @@
   }
  },
  {
+  "id": "cit-scripture-exodus-17-1-7",
+  "source": {
+   "en": "Holy Scripture: Exodus 17:1-7"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-exodus-14-21-28",
+  "source": {
+   "en": "Holy Scripture: Exodus 14:21-28"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
+  "id": "cit-scripture-exodus-15-4",
+  "source": {
+   "en": "Holy Scripture: Exodus 15:4"
+  },
+  "kind": "primary-scripture",
+  "note": {
+   "en": "Public-domain biblical text (KJV/ASV) bundled in-app; primary narrative source for the claim."
+  }
+ },
+ {
   "id": "cit-scripture-numbers-21-21-31",
   "source": {
    "en": "Holy Scripture: Numbers 21:21-31"
@@ -10239,6 +10269,16 @@
   "kind": "gazetteer"
  },
  {
+  "id": "cit-etopo-2022",
+  "source": {
+   "en": "NOAA National Centers for Environmental Information, ETOPO 2022 Global Relief Model (bedrock elevation; 60 arc-second subset via ERDDAP dataset ETOPO_2022_v1_60s)"
+  },
+  "kind": "gazetteer",
+  "note": {
+   "en": "Bathymetry and topography grid used for Red Sea crossing transect grades in docs/research/2026-12-08-red-sea-crossing-grades.md. In this region the ice-surface and bedrock surfaces match (no ice sheet)."
+  }
+ },
+ {
   "id": "cit-openbible-ras-es-safsafeh",
   "source": {
    "en": "OpenBible.info, 'Ras es Safsafeh' (sources listed there: OpenStreetMap and Wikidata)"
@@ -10278,5 +10318,21 @@
   "note": {
    "en": "Models an ancient lagoon near Tanis, in the northeastern Nile Delta."
   }
+ },
+ {
+  "id": "cit-osm-wadi-feiran-540272916",
+  "source": {
+   "en": "OpenStreetMap way 540272916 (Wadi Feiran region centroid)"
+  },
+  "url": "https://www.openstreetmap.org/way/540272916",
+  "kind": "gazetteer"
+ },
+ {
+  "id": "cit-osm-al-bad-1237951657",
+  "source": {
+   "en": "OpenStreetMap node 1237951657 (al-Bad town)"
+  },
+  "url": "https://www.openstreetmap.org/node/1237951657",
+  "kind": "gazetteer"
  }
 ]

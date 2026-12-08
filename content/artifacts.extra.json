@@ -677,5 +677,51 @@
    "cit-wikipedia-tel-hazor",
    "cit-ref-negev-gibson"
   ]
+ },
+ {
+  "id": "artifact-nuweiba-chariot-wheels-claim",
+  "name": {
+   "en": "Reported chariot-wheel shapes off Nuweiba (disputed)"
+  },
+  "siteId": "site-red-sea-crossing",
+  "modernLocation": {
+   "en": "Gulf of Aqaba offshore of Nuweiba, Egypt (claim only; not museum-accessioned)"
+  },
+  "corroborates": {
+   "en": "Divers and explorers associated with Ron Wyatt reported coral-encrusted wheel-like shapes on the seabed off the Nuweiba beach. No excavation report, museum accession, or peer-reviewed publication confirms Exodus chariot remains at this spot."
+  },
+  "confidence": "disputed",
+  "reviewStatus": "draft",
+  "claimStatus": "claimed-not-confirmed",
+  "disputes": {
+   "en": "Reported and disputed: Wyatt Archaeological Research published the claim, but Gordon Franz and other researchers argue the crossing, depth, and identification are unsupported. No museum accession or confirmed archaeological find."
+  },
+  "citations": [
+   "cit-wyatt-chariot-wheels",
+   "cit-franz-not-lawz-2007"
+  ]
+ },
+ {
+  "id": "artifact-nuweiba-human-remains-claim",
+  "name": {
+   "en": "Reported human remains off Nuweiba (disputed)"
+  },
+  "siteId": "site-red-sea-crossing",
+  "modernLocation": {
+   "en": "Gulf of Aqaba offshore of Nuweiba, Egypt (claim only; not museum-accessioned)"
+  },
+  "corroborates": {
+   "en": "The same popular expedition literature that publicized wheel-shaped coral off Nuweiba also claimed human bones on the seabed. The repo treats that as a separate, unconfirmed report, not a documented excavation."
+  },
+  "confidence": "disputed",
+  "reviewStatus": "draft",
+  "claimStatus": "claimed-not-confirmed",
+  "disputes": {
+   "en": "Claimed, not confirmed: Franz's critique of the Nuweiba crossing does not verify bones or wheels and warns against treating coral shapes as Exodus relics. No accession records or scholarly publication."
+  },
+  "citations": [
+   "cit-wyatt-chariot-wheels",
+   "cit-franz-not-lawz-2007"
+  ]
  }
 ]
