@@ -2861,5 +2861,81 @@
   "disputes": {
    "en": "That Peter died at Rome is early, widespread and uncontradicted in the ancient sources, but it is tradition rather than documentation: no first-century text states it outright, and the identification of the bones found beneath the basilica is disputed."
   }
+ },
+ {
+  "id": "stop-hezekiah-0",
+  "journeyId": "journey-hezekiah",
+  "order": 0,
+  "siteId": "site-lachish",
+  "title": {
+   "en": "Lachish stormed"
+  },
+  "legMode": "start",
+  "dateRange": {
+   "startYear": -701,
+   "endYear": -701,
+   "display": {
+    "en": "701 BC"
+   },
+   "approximate": true
+  },
+  "eventSummary": {
+   "en": "In Hezekiah's fourteenth year Sennacherib came up against all the fortified cities of Judah and took them. Lachish was the siege he chose to carve on his palace walls at Nineveh: siege ramp, battering rams, and deportees, matching 2 Kings 18:13-17 and the assault layer at Tell ed-Duweir. 2 Chronicles 32:9 places him there while Jerusalem was still held. The ink letters found in the burned gate belong to Nebuchadnezzar's later siege, about 589 BC, and are a different campaign."
+  },
+  "scriptureRefs": [
+   "2 Kings 18:13-17",
+   "2 Chronicles 32:9",
+   "Isaiah 36:1-2"
+  ],
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-scripture-2-kings-18-13-17",
+   "cit-scripture-2-chronicles-32-9",
+   "cit-scripture-isaiah-36-1-2",
+   "cit-arch-sennacherib-prism-bm",
+   "cit-ref-negev-gibson"
+  ],
+  "persons": [
+   "person-hezekiah"
+  ]
+ },
+ {
+  "id": "stop-hezekiah-1",
+  "journeyId": "journey-hezekiah",
+  "order": 1,
+  "siteId": "site-jerusalem",
+  "title": {
+   "en": "Jerusalem spared"
+  },
+  "legMode": "land",
+  "dateRange": {
+   "startYear": -701,
+   "endYear": -701,
+   "display": {
+    "en": "701 BC"
+   },
+   "approximate": true
+  },
+  "eventSummary": {
+   "en": "The city was not taken. 2 Kings 19:32-36 promises survival and records the Assyrian withdrawal. Hezekiah had prepared the waterworks named in 2 Kings 20:20, the Siloam tunnel, and his royal seal has come to light in the City of David. Sennacherib's own account says he shut Hezekiah up like a bird in a cage and does not claim he took the city. The palace pictures of the Lachish siege are on the Lachish stop."
+  },
+  "scriptureRefs": [
+   "2 Kings 19:32-37",
+   "2 Kings 20:20"
+  ],
+  "confidence": "high",
+  "reviewStatus": "self-reviewed",
+  "citations": [
+   "cit-scripture-2-kings-19-32-37",
+   "cit-scripture-2-kings-20-20",
+   "cit-arch-sennacherib-prism-bm",
+   "cit-iaa-siloam-dam-2025",
+   "cit-ref-bright"
+  ],
+  "persons": [
+   "person-hezekiah",
+   "person-isaiah"
+  ]
  }
 ]
