@@ -546,5 +546,37 @@
    "cit-ref-keener-bbcnt",
    "cit-src-eusebius-he"
   ]
+ },
+ {
+  "id": "journey-hezekiah",
+  "title": {
+   "en": "Hezekiah's crisis — Lachish and Jerusalem"
+  },
+  "kind": "monarchy",
+  "dateRange": {
+   "startYear": -701,
+   "endYear": -701,
+   "display": {
+    "en": "701 BC"
+   },
+   "approximate": true
+  },
+  "summary": {
+   "en": "Sennacherib's army took Judah's fortified cities and stormed Lachish, the siege he pictured on his palace walls. Jerusalem was not taken. The tunnel that brought water inside the walls, Hezekiah's seal, and Sennacherib's own record that he shut Hezekiah up like a bird are the finds that meet this campaign. The ink letters from Lachish belong to Nebuchadnezzar's later siege."
+  },
+  "color": "#6b3a2a",
+  "stops": [
+   "stop-hezekiah-0",
+   "stop-hezekiah-1"
+  ],
+  "citations": [
+   "cit-scripture-2-kings-18-13-17",
+   "cit-arch-sennacherib-prism-bm",
+   "cit-ref-bright",
+   "cit-thiele-chronology"
+  ],
+  "chronologyNotes": {
+   "en": "701 BC is the conventional date for Sennacherib's campaign against Judah. Competing chronologies shift Hezekiah's regnal years but usually keep this campaign in the early seventh century."
+  }
  }
 ]
