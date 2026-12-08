@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Citations, ClaimMeta, ReferenceStack } from '../content/citations';
+import { Citations, ClaimMeta, ReferenceStack, proseParagraphs } from '../content/citations';
 import type { TSite } from '../content/schema';
 import type { BundleIndex } from '../content/useBundle';
 
@@ -46,7 +46,24 @@ export function SiteCandidates({
                   <div className="site-candidates__head">
                     <strong>{label}</strong>
                     <ClaimMeta confidence={c.confidence} />
+                    {c.claimStatus && (
+                      <span className={`claim-status claim-status--${c.claimStatus}`}>
+                        {t(`sourcing.claimStatus.${c.claimStatus}`)}
+                      </span>
+                    )}
                   </div>
+                  {c.body ? (
+                    <div className="site-candidates__card">
+                      {proseParagraphs(c.body.en).map((p) => (
+                        <p key={p.slice(0, 48)} className="site-candidates__body-text">{p}</p>
+                      ))}
+                    </div>
+                  ) : (
+                    c.note && <p className="site-candidates__note">{c.note.en}</p>
+                  )}
+                  {c.pinPrecision && (
+                    <p className="site-candidates__precision">{t(`sourcing.pinPrecision.${c.pinPrecision}`)}</p>
+                  )}
                   <p className="site-candidates__coords">{formatCoords(c.lat, c.lon)}</p>
                   {onFocusCandidate && (
                     <button
