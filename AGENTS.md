@@ -2,6 +2,12 @@
 
 Read `learnings/` before planning non-trivial work, and add an entry after it (see `learnings/README.md`).
 
+## Agent routing
+
+Parent holds judgment and dispatch per `~/.grok/rules/director.md`. Class 0 stays in the parent. CodeGraph first when `.codegraph/` exists; noisy hunts, builds, and large diffs → **scan** / **employee** / **debugger**.
+
+Before `/compact` or `/new` on an in-progress task, write a short handoff and restart from it — no prior-transcript paste. Token hygiene: `~/.grok/rules/context-budget.md` and `/cached-tokens`.
+
 ## Store notes (Play / TestFlight)
 
 Play and TestFlight release notes are written for end users and must stay under 500 characters.
