@@ -2,6 +2,19 @@
 
 All notable changes to Journeys are documented in this file.
 
+## [0.3.32] - 2026-12-08
+
+### Store notes
+
+Hezekiah's story now walks from Lachish to Jerusalem. New finds include the priestly blessing on silver, Balaam's name, Belshazzar, a Jewish temple in Egypt, the Great Isaiah Scroll, Shishak's campaign, Ekron, ivory from Samaria, the temple warning, and a Jerusalem synagogue inscription. An Egyptian mining temple in Sinai is on the map.
+
+### Details
+
+- Hezekiah journey from Lachish to Jerusalem (`journey-hezekiah`).
+- Finds: Ketef Hinnom (priestly blessing), Deir Alla (Balaam), Belshazzar cylinder, Elephantine Jewish temple, Great Isaiah Scroll, Serabit el-Khadim (Egyptian mining temple in Sinai, not an Israelite camp).
+- Confirmed finds: Shoshenq/Shishak Karnak list (no readable Jerusalem mention), Ekron inscription (city name, not the ark story), Samaria ivories (medium confidence), temple warning inscription (barrier text, not the arrest narrative), Theodotos synagogue (not the Freedmen synagogue).
+- Soleb omitted (south of map bounds).
+
 ## [0.3.31] - 2026-12-08
 
 ### Store notes
